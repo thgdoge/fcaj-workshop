@@ -1,57 +1,36 @@
 ---
-title: "Week 12 Worklog"
-date: 2024-01-01
-weight: 2
+title: "Week 12: Exploring AWS Security and Governance"
+date: 2026-11-27
+weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 12 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Grasp the foundational principles of cloud security and governance on AWS.
+* Examine AWS Identity and Access Management (IAM) and fine-grained access control mechanisms.
+* Understand core AWS security services and how they safeguard cloud workloads and data.
+* Learn how to monitor, detect, and respond to potential security threats across an AWS environment.
+* Review industry-recommended security best practices for administering AWS resources.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | - Review core AWS cloud security fundamentals. <br> - Examine IAM users, groups, roles, and policies. <br> - Understand how the principle of least privilege limits excess access. | 30/11/2026 | 30/11/2026 | [IAM Workshop](https://000002.awsfcaj.com/) |
+| Tuesday | - Study IAM policy design and permission governance. <br> - Explore role-based access control alongside IAM permission boundaries. <br> - Review standardized access management practices across teams. | 01/12/2026 | 01/12/2026 | [IAM Permission Boundaries](https://000030.awsfcaj.com/) |
+| Wednesday | - Explore AWS Key Management Service (KMS) for cryptographic key lifecycle management. <br> - Understand encryption keys and data protection workflows. <br> - Study core concepts of encryption at rest. <br> - Examine how AWS KMS integrates with Amazon S3 to encrypt and safeguard stored objects. | 02/12/2026 | 02/12/2026 | [AWS KMS](https://000033.awsfcaj.com/) |
+| Thursday | - Study AWS Web Application Firewall (WAF) and rule-based traffic inspection. <br> - Understand how filtering malicious HTTP/HTTPS requests protects web applications. <br> - Review foundational web application security concepts. | 03/12/2026 | 03/12/2026 | [AWS WAF](https://000026.awsfcaj.com/) |
+| Friday | - Explore AWS threat detection and security posture services, including Amazon GuardDuty and AWS Security Hub. <br> - Understand automated threat detection and prioritized security findings. <br> - Recognize the operational value of centralized security monitoring. | 04/12/2026 | 04/12/2026 | [Amazon GuardDuty](https://000098.awsfcaj.com/) / [AWS Security Hub](https://000018.awsfcaj.com/) |
+| Saturday – Sunday | - Review overarching AWS security best practices. <br> - Synthesize key concepts across IAM governance, data encryption, web application protection, and threat detection. <br> - Consolidate all technical takeaways covered throughout the week. | 05/12/2026 | 06/12/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
 ### Week 12 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Built a stronger grasp of foundational security and governance principles on AWS.
+* Mastered the roles of IAM users, groups, roles, policies, and the principle of least privilege.
+* Explored structured permission management and access delegation mechanisms such as permission boundaries.
+* Understood how AWS KMS manages encryption keys to protect sensitive data at rest.
+* Learned how AWS WAF shields web applications by filtering and inspecting incoming web traffic.
+* Gained familiarity with continuous threat detection and centralized security posture services, including Amazon GuardDuty and AWS Security Hub.
+* Reinforced awareness of AWS security best practices and the necessity of ongoing cloud resource monitoring.

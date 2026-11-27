@@ -1,57 +1,36 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 1 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Get acquainted with the internship program structure and collaborative learning environment at First Cloud AI Journey.
+- Build a foundational understanding of AWS and core cloud computing service categories.
+- Install, configure, and practice navigating the AWS Management Console alongside the AWS CLI.
+- Explore Amazon EC2 fundamentals and perform basic cloud instance provisioning and administration.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Tasks to be completed this week:
 
+| Day | Task | Start Date | Completion Date | References |
+| --- | --- | --- | --- | --- |
+| 2 | - Join the internship kickoff and orientation session.<br>- Meet the mentors and fellow interns in the First Cloud AI Journey cohort.<br>- Review program guidelines, expectations, and the overall study roadmap. | 14/09/2026 | 14/09/2026 | |
+| 2 | - Study core Cloud Computing concepts and the AWS ecosystem.<br>- Examine the primary AWS service domains, including Compute, Storage, Networking, and Database.<br>- Summarize the purpose and representative services within each domain. | 14/09/2026 | 14/09/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| 2 | - Register and set up an AWS Free Tier account.<br>- Explore the layout and navigation of the AWS Management Console.<br>- Install the AWS CLI on a local workstation.<br>- Configure credentials including Access Key, Secret Key, and Default Region.<br>- Run introductory AWS CLI commands to validate authentication and connectivity. | 14/09/2026 | 14/09/2026 | [Creating Your First AWS Account](https://000001.awsfcaj.com/)<br>[AWS CLI Workshop](https://000011.awsfcaj.com/) |
+| 2 | - Study foundational Amazon EC2 architecture and terminology.<br>- Understand key components such as Instance Types, AMIs, EBS volumes, and Elastic IPs.<br>- Learn how to generate Key Pairs and authenticate to EC2 instances via SSH. | 14/09/2026 | 14/09/2026 | [Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
+| 2 | - Provision a hands-on Amazon EC2 instance.<br>- Configure inbound and outbound rules using Security Groups.<br>- Establish a remote SSH session to the running EC2 instance.<br>- Attach an additional EBS Volume and verify storage availability on the instance. | 14/09/2026 | 14/09/2026 | [Amazon EC2 Workshop](https://000004.awsfcaj.com/) |
 
 ### Week 1 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+During the first week, I acclimated to the learning environment and hands-on workflow of the First Cloud AI Journey program. Attending the orientation session gave me a clear picture of the internship roadmap, operational guidelines, and key deliverables expected throughout the program.
 
-* Successfully created and configured an AWS Free Tier account.
+Working through the Cloud Journey documentation, I built a solid grasp of Cloud Computing fundamentals and the broader Amazon Web Services (AWS) platform. Specifically, I learned how AWS categorizes its offerings into core pillars such as Compute, Storage, Networking, and Database—providing a clear mental model of how cloud building blocks combine to host and operate real-world systems.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+Alongside theoretical study, I created an AWS Free Tier account and practiced navigating the AWS Management Console to locate services and inspect cloud resources. I also installed the AWS CLI on my local machine and configured it with my Access Key, Secret Key, and Default Region, running baseline commands to verify seamless communication between my workstation and my AWS environment.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+On the compute side, I explored essential Amazon EC2 concepts including AMIs, Instance Types, EBS, and Elastic IPs before launching an instance, configuring its Security Group, and connecting remotely via SSH. I also practiced attaching an extra EBS Volume to expand instance storage. While I initially ran into minor hurdles with Security Group rules and SSH connection permissions, reviewing the network settings against the lab guide helped me diagnose the root causes and resolve them independently.
 
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+By the end of Week 1, I had established a solid baseline in AWS, gained practical familiarity with both web and command-line management tools, and mastered the end-to-end process of deploying and accessing an EC2 server—laying strong groundwork for deeper cloud services in the coming weeks.

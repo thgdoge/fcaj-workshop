@@ -1,59 +1,45 @@
----
-title: "Worklog Tuần 8"
-date: 2024-01-01
-weight: 1
-chapter: false
-pre: " <b> 1.8. </b> "
----
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
++++
+title = "Worklog Tuần 8"
+date = 2026-11-02
+weight = 8
+chapter = false
+pre = "<b> 1.8. </b>"
++++
 
+# Tuần 8: Tìm hiểu quy trình CI/CD trên AWS
 
-### Mục tiêu tuần 8:
+## 1. Mục tiêu công việc
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững bức tranh tổng quan về CI/CD (Continuous Integration và Continuous Delivery/Deployment).
+- Hiểu rõ vai trò của CI/CD trong việc tự động hóa chu trình đóng gói, kiểm thử và phát hành phần mềm.
+- Nghiên cứu bộ dịch vụ hỗ trợ CI/CD trên AWS gồm CodeCommit, CodeBuild, CodeDeploy và CodePipeline.
+- Hiểu cách liên kết các dịch vụ riêng lẻ thành một luồng triển khai tự động xuyên suốt.
+- Thực hành dựng pipeline theo tài liệu hướng dẫn và kiểm chứng quá trình vận hành thực tế.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+## 2. Công việc thực hiện
 
+| STT | Nội dung công việc | Ngày bắt đầu | Ngày hoàn thành |
+|---|---|---|---|
+| 1 | Tìm hiểu nền tảng lý thuyết về CI/CD và phân biệt rạch ròi giữa Continuous Integration, Continuous Delivery và Continuous Deployment. | 02/11/2026 | 02/11/2026 |
+| 2 | Khảo sát AWS CodeCommit cùng chức năng lưu trữ, quản lý phiên bản mã nguồn dự án. | 02/11/2026 | 02/11/2026 |
+| 3 | Tìm hiểu AWS CodeBuild, cấu trúc tiến trình build và cách định nghĩa kịch bản biên dịch qua tệp `buildspec.yml`. | 02/11/2026 | 02/11/2026 |
+| 4 | Nghiên cứu AWS CodeDeploy và cơ chế tự động đưa ứng dụng lên các máy chủ Amazon EC2. | 02/11/2026 | 02/11/2026 |
+| 5 | Tìm hiểu AWS CodePipeline và cách kết nối liền mạch ba giai đoạn Source, Build và Deploy thành một pipeline hoàn chỉnh. | 02/11/2026 | 02/11/2026 |
+| 6 | Thực hành thiết lập pipeline triển khai ứng dụng lên EC2 theo hướng dẫn workshop; giám sát tiến trình chạy và xác minh kết quả. | 02/11/2026 | 02/11/2026 |
+| 7 | Thực hành theo dõi trạng thái từng bước trong pipeline, đọc nhật ký lỗi và khoanh vùng nguyên nhân khi một giai đoạn gặp sự cố. | 02/11/2026 | 02/11/2026 |
 
-### Kết quả đạt được tuần 8:
+## 3. Kết quả đạt được
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+- Nắm bắt rõ mục tiêu cốt lõi của CI/CD và giá trị của việc tự động hóa quy trình phát triển, kiểm thử cũng như phát hành ứng dụng.
+- Phân định rõ chức năng của **AWS CodeCommit** trong quản lý mã nguồn, **AWS CodeBuild** trong đóng gói bản dựng và **AWS CodeDeploy** trong triển khai tự động.
+- Hiểu cách **AWS CodePipeline** điều phối thứ tự thực thi và luồng dữ liệu giữa các giai đoạn của quy trình CI/CD.
+- Nắm vững mối liên kết kỹ thuật giữa bộ bốn dịch vụ CodeCommit, CodeBuild, CodeDeploy và CodePipeline trong bài toán triển khai ứng dụng lên EC2.
+- Biết cách giám sát trạng thái vận hành của pipeline, kiểm tra chi tiết từng giai đoạn và phân tích thông báo lỗi để hỗ trợ khắc phục sự cố.
+- Củng cố kiến thức nền tảng về tự động hóa quy trình phát hành phần mềm trên hạ tầng AWS.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+## 4. Tài liệu tham khảo
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- [AWS Cloud Journey – Workshop CodePipeline triển khai ứng dụng lên EC2](https://000023.awsfcaj.com/)
+- [AWS CodePipeline Documentation](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
+- [AWS CodeBuild Documentation](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
+- [AWS CodeDeploy Documentation](https://docs.aws.amazon.com/codedeploy/latest/userguide/welcome.html)

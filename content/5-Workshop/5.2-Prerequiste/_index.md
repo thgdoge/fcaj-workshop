@@ -28,3 +28,19 @@ The repository separates the client-side web interface (`frontend/`) from the se
 ![Source Code Organization of AWS Phishing Detection Engine](/images/2-prerequiste/repo-structure.png)
 
 * **`frontend/`**: Single-page interface (`index.html`), styling (`css/style.css`), and modular JavaScript (`js/config.js`, `api.js`, `main.js`, `ui.js`).
+* **`backend/`**:
+  * **Lambda Handlers:** `ingest_lambda.py`, `status_lambda.py`, `fast_detect_worker.py`, `file_detect_worker.py`.
+  * **`common/`:** Shared modules (`pipeline.py`, `scoring.py`, `reputation.py`, `net.py` with SSRF protection, `store.py`, `api_keys.py`, `textnorm.py`).
+  * **`detectors/`:** Specialized detection logic (`link.py`, `email_msg.py`, `file.py`, `domains.py`, `base.py`).
+  * **`tests/` & `samples/`:** Automated `unittest` suite and offline sample email inputs (`email_binh_thuong.txt`, `email_lua_dao.txt`).
+  * **Utilities:** `scan_local.py` (offline CLI scanner) and `build_zip.py` (deployment packaging script).
+
+---
+
+#### 3. Clone Repository, Run Unit Tests & Build Worker Package
+
+1. Clone the repository and navigate to the `backend` directory:
+
+```bash
+git clone [https://github.com/thgdoge/AWS-Phishing-Detection.git](https://github.com/thgdoge/AWS-Phishing-Detection.git)
+cd AWS-Phishing-Detection/backend

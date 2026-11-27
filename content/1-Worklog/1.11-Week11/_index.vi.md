@@ -1,59 +1,49 @@
----
-title: "Worklog Tuần 11"
-date: 2024-01-01
-weight: 2
-chapter: false
-pre: " <b> 1.11. </b> "
----
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
++++
+title = "Worklog Tuần 11"
+date = 2026-11-23
+weight = 11
+chapter = false
+pre = "<b> 1.11. </b>"
++++
 
+# Tuần 11: Tìm hiểu Containerization với Docker và AWS
 
-### Mục tiêu tuần 11:
+## 1. Mục tiêu công việc
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững khái niệm Containerization và vai trò của công nghệ container trong triển khai ứng dụng hiện đại.
+- Hiểu rõ các thành phần nền tảng của Docker gồm Images, Containers, Dockerfile và Docker Engine.
+- Thành thạo quy trình đóng gói Docker Image và khởi chạy, quản lý Container.
+- Tìm hiểu Amazon Elastic Container Registry (ECR) trong việc lưu trữ và quản lý phiên bản Docker Images trên AWS.
+- Nghiên cứu kiến trúc Amazon Elastic Container Service (ECS) cùng các thành phần cốt lõi như Clusters, Task Definitions, Tasks và Services.
+- Khảo sát quy trình triển khai ứng dụng container hoàn chỉnh trên AWS thông qua sự kết hợp giữa Docker, ECR và ECS.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+## 2. Công việc thực hiện
 
+| STT | Nội dung công việc | Ngày bắt đầu | Ngày hoàn thành |
+|---|---|---|---|
+| 1 | Tìm hiểu nguyên lý nền tảng của Containerization và so sánh sự khác biệt kiến trúc giữa Container với máy ảo truyền thống (Virtual Machine – VM). | 23/11/2026 | 23/11/2026 |
+| 2 | Khảo sát hệ sinh thái Docker cùng các thành phần chính gồm Docker Engine, Docker Image, Container và Dockerfile. | 23/11/2026 | 23/11/2026 |
+| 3 | Nghiên cứu quy trình viết Dockerfile, đóng gói Docker Image, khởi chạy Container và thực hiện các thao tác quản trị vòng đời cơ bản. | 23/11/2026 | 23/11/2026 |
+| 4 | Tìm hiểu dịch vụ Amazon ECR, cách tổ chức Repository và phương thức lưu trữ, quản lý Docker Images trên AWS. | 23/11/2026 | 23/11/2026 |
+| 5 | Nghiên cứu Amazon ECS cùng các thành phần điều phối trọng tâm như Cluster, Task Definition, Task và Service. | 23/11/2026 | 23/11/2026 |
+| 6 | Tìm hiểu quy trình phối hợp giữa Docker và Amazon ECR để gắn thẻ (tag), đẩy (push) và chuẩn bị Container Image sẵn sàng cho triển khai trên ECS. | 23/11/2026 | 23/11/2026 |
+| 7 | Khảo sát quy trình triển khai và vận hành ứng dụng container trên Amazon ECS, bao gồm cách giám sát trạng thái hoạt động của Task và Service. | 23/11/2026 | 23/11/2026 |
 
-### Kết quả đạt được tuần 11:
+## 3. Kết quả đạt được
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+- Hiểu rõ bản chất của Containerization và lợi ích khi đóng gói trọn vẹn mã nguồn ứng dụng cùng các thư viện phụ thuộc vào trong container.
+- Phân biệt rạch ròi đặc điểm kiến trúc và mức độ tối ưu tài nguyên giữa Container và Virtual Machine.
+- Nắm vững chức năng của **Docker Engine**, **Docker Image**, **Container** và **Dockerfile** trong toàn bộ chu trình xây dựng, đóng gói và chạy ứng dụng.
+- Thành thạo quy trình khởi tạo Docker Image từ Dockerfile và chạy các Container độc lập từ Image đó.
+- Hiểu được vai trò của **Amazon ECR** như một kho lưu trữ tập trung, an toàn cho các Container Images trên hạ tầng AWS.
+- Nắm bắt kiến trúc tổng thể của **Amazon ECS** cùng mối liên kết vận hành giữa Cluster, Task Definition, Task và Service.
+- Hình dung rõ luồng triển khai xuyên suốt từ khâu đóng gói Docker Image trên máy cục bộ, đẩy lên ECR cho đến khởi chạy ứng dụng trên ECS.
+- Nhận thức rõ tầm quan trọng của việc theo dõi trạng thái Task và Service nhằm đảm bảo ứng dụng container vận hành ổn định.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+## 4. Tài liệu tham khảo
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- [AWS Cloud Journey – Docker Workshop](https://000015.awsfcaj.com/)
+- [AWS Cloud Journey – Amazon ECS Workshop](https://000016.awsfcaj.com/)
+- [Docker Documentation](https://docs.docker.com/)
+- [Amazon ECR Documentation](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html)
+- [Amazon ECS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html)

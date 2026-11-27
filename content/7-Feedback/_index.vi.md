@@ -1,44 +1,38 @@
----
+﻿---
 title: "Chia sẻ, đóng góp ý kiến"
-date: 2024-01-01
+date: 2026-11-27
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
+> Không gian ghi lại những cảm nhận, trải nghiệm thực tế và đóng góp ý kiến cá nhân trong hành trình đồng hành cùng First Cloud AI Journey, góp phần hỗ trợ đội ngũ FCAJ tiếp tục hoàn thiện và nâng cao chất lượng chương trình.
 
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Môi trường tại First Cloud AI Journey tạo được sự cân bằng hài hòa giữa tính chuyên nghiệp và sự cởi mở, gần gũi. Mọi người luôn sẵn sàng hỗ trợ mỗi khi mình gặp khó khăn, kể cả những vấn đề ngoài phạm vi công việc được giao. Bầu không khí tích cực này giúp mình tự tin trình bày quan điểm, chủ động trao đổi và tiếp thu kiến thức hiệu quả hơn.
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+**2. Sự hỗ trợ từ Mentor và Ban tổ chức (Admin)**  
+Đội ngũ Mentor luôn theo sát tiến độ học tập và quá trình triển khai nhiệm vụ. Thay vì đưa ngay đáp án có sẵn, các anh/chị định hướng phương pháp tiếp cận để mình nắm vững gốc rễ vấn đề và tự tìm ra lời giải. Bên cạnh đó, đội ngũ Admin phản hồi rất nhanh chóng, cung cấp đầy đủ tài liệu và thông báo kịp thời giúp mình bám sát lộ trình chung.
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+**3. Mức độ phù hợp với định hướng chuyên ngành**  
+Hệ thống bài thực hành và dự án của chương trình gắn kết chặt chẽ với nền tảng Công nghệ thông tin cùng định hướng phát triển nghề nghiệp trong lĩnh vực Cloud Computing. Việc trực tiếp thao tác trên hệ sinh thái AWS, GitHub, Docker và làm quen với quy trình triển khai thực tế đã bổ trợ thiết thực cho kiến thức lý thuyết trên giảng đường.
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+**4. Cơ hội phát triển chuyên môn và kỹ năng mềm**  
+Chương trình là bệ phóng vững chắc giúp mình hoàn thiện cả năng lực kỹ thuật lẫn kỹ năng làm việc. Ngoài kiến thức chuyên sâu về các dịch vụ AWS, mình đã nâng cao đáng kể khả năng tự nghiên cứu tài liệu kỹ thuật, quản lý thời gian, phối hợp nhóm cũng như kỹ năng viết tài liệu và thuyết trình báo cáo kết quả.
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+**5. Văn hóa kết nối và tinh thần đồng đội**  
+Tinh thần chia sẻ tri thức cởi mở là điểm nhấn ấn tượng; mọi khoảng cách giữa mentor, ban tổ chức và thực tập sinh đều được thu hẹp thông qua các buổi trao đổi thẳng thắn. Các buổi workshop định kỳ cũng mang đến nhiều kinh nghiệm thực chiến quý báu từ những người đi trước.
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+**6. Chính sách và cơ chế hỗ trợ thực tập sinh**  
+Lộ trình đào tạo được thiết kế khoa học, kết hợp nhịp nhàng giữa tài liệu tự học, workshop chuyên đề và dự án thực hành. Cơ chế sắp xếp thời gian linh hoạt tạo điều kiện thuận lợi để sinh viên cân bằng hài hòa giữa lịch học ở trường và mục tiêu của kỳ thực tập.
 
+### Điểm tâm đắc nhất
+Điều khiến mình hài lòng nhất là được rèn luyện trong một môi trường chú trọng thực hành với lộ trình rõ ràng. Không dừng lại ở lý thuyết, mình được trực tiếp hoàn thành các bài lab, xây dựng sản phẩm và triển khai lên hạ tầng AWS, đồng thời sự dẫn dắt mang tính gợi mở từ mentor đã giúp mình hình thành tư duy giải quyết vấn đề độc lập.
 
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+### Đề xuất & Mong muốn
+Ban tổ chức có thể mở rộng thêm các buổi giao lưu hoặc phiên chia sẻ mở (sharing session) giữa mentor và thực tập sinh để tăng cường cơ hội trao đổi kinh nghiệm làm việc thực tế cũng như định hướng lộ trình nghề nghiệp.
 
-
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+### Lời cảm ơn & Góp ý
+Xin gửi lời cảm ơn chân thành tới toàn bộ đội ngũ First Cloud AI Journey vì đã kiến tạo một chương trình đào tạo chất lượng và giàu tính thực tiễn cho sinh viên. Chặng đường vừa qua không chỉ giúp mình củng cố kiến thức về Cloud/AWS mà còn rèn luyện tác phong làm việc chuyên nghiệp và thói quen tự học bền bỉ. Chúc chương trình ngày càng phát triển vững mạnh, mở rộng thêm nhiều bài toán thực tế và tiếp tục là cầu nối hiệu quả đưa sinh viên đến gần hơn với ngành Điện toán đám mây.

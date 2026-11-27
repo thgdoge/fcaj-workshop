@@ -1,126 +1,123 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-09-29
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: AWS Cloud & AI Day Hanoi – Watch Party: Ho Chi Minh City (*GenAI-Powered App-DB Modernization* Session)
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Share industry best practices for architecting modern, cloud-native applications.
+- Introduce Domain-Driven Design (DDD) principles alongside Event-Driven Architecture patterns.
+- Provide practical criteria for choosing the right AWS compute model for different workloads.
+- Showcase generative AI tools that accelerate and streamline the software development lifecycle (SDLC).
 
 ### Speakers
 
 - **Jignesh Shah** – Director, Open Source Databases
 - **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Fabrianne Effendi** – Associate Specialist Solutions Architect, Serverless, Amazon Web Services
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Challenges of Legacy Application Architectures
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **Slow release cycles:** Monolithic dependencies delay feature delivery, leading to missed market opportunities and lost revenue.
+- **Operational inefficiency:** Tightly coupled components reduce engineering productivity and drive up maintenance overhead.
+- **Security and compliance gaps:** Outdated systems struggle to meet modern security standards, increasing breach risks and reputational damage.
 
-#### Transitioning to modern application architecture – Microservices
+#### Transitioning to Modern Microservices Architecture
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+Refactoring legacy systems into modular architectures where each business capability operates as an **independent service** communicating asynchronously via **events**, anchored by three technical pillars:
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+- **Queue Management:** Decouple producers and consumers to absorb traffic spikes and handle asynchronous tasks reliably.
+- **Caching Strategy:** Minimize database load and accelerate response latency for frequently accessed data.
+- **Message Handling:** Enable flexible, fault-tolerant routing and communication across distributed services.
 
 #### Domain-Driven Design (DDD)
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+- **Four-step modeling workflow:** Identify domain events $\rightarrow$ arrange events along a chronological timeline $\rightarrow$ identify actors and triggers $\rightarrow$ define clear bounded contexts.
+- **Bookstore case study:** Practical walkthrough demonstrating how DDD decomposes a real-world business domain into manageable services.
+- **Context mapping:** Seven integration patterns governing how separate bounded contexts interact and share data cleanly.
 
 #### Event-Driven Architecture
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+- **Three core integration patterns:** Publish/Subscribe, Point-to-Point, and Event Streaming.
+- **Architectural advantages:** Promotes loose coupling between services, independent horizontal scalability, and stronger system resilience.
+- **Synchronous vs. asynchronous trade-offs:** Evaluating latency, consistency, and failure-isolation compromises when choosing interaction models.
 
 #### Compute Evolution
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+- **Shared Responsibility progression:** Moving up the abstraction stack from **Amazon EC2 $\rightarrow$ Amazon ECS $\rightarrow$ AWS Fargate $\rightarrow$ AWS Lambda** to reduce infrastructure management overhead.
+- **Serverless value proposition:** Eliminates server provisioning and patching, scales automatically with demand, and aligns billing strictly with actual execution.
+- **Functions vs. Containers:** Decision criteria based on execution duration, runtime customization, cold-start sensitivity, and traffic patterns.
 
 #### Amazon Q Developer
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- **End-to-end SDLC assistance:** AI-powered support spanning architecture planning, code generation, testing, debugging, and ongoing maintenance.
+- **Automated code transformation:** Accelerates runtime upgrades such as Java version migrations and .NET modernization.
+- **AWS Transform agents:** Streamlines complex legacy migration workloads across VMware, Mainframe, and .NET environments.
 
 ### Key Takeaways
 
 #### Design Mindset
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Business-first approach:** Architecture decisions should always start from core business domains and workflows rather than chasing technology trends.
+- **Ubiquitous language:** Establishing a shared vocabulary bridges communication gaps between business stakeholders and engineering teams.
+- **Bounded contexts:** Defining explicit domain boundaries keeps complexity manageable as large systems evolve.
 
 #### Technical Architecture
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- **Event storming:** A collaborative workshop technique for mapping complex business processes directly into domain events.
+- **Event-driven communication:** Replacing brittle chains of synchronous API calls with asynchronous event flows improves fault tolerance.
+- **Integration pattern selection:** Knowing when to apply synchronous requests, asynchronous queues, pub/sub topics, or data streams.
+- **Compute spectrum evaluation:** Matching workloads intentionally across virtual machines, containers, and serverless functions.
 
 #### Modernization Strategy
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Phased transformation:** Modernizing incrementally along a clear roadmap avoids the operational risks of a "big-bang" rewrite.
+- **7Rs migration framework:** Selecting tailored modernization paths (such as Refactor, Replatform, or Rehost) based on each application's business value and technical state.
+- **ROI-driven execution:** Measuring modernization success through both infrastructure cost optimization and faster business agility.
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Introduce DDD practices:** Facilitate event storming sessions with team members to clarify domain workflows before writing code.
+- **Refine service boundaries:** Use bounded contexts to structure modular components cleanly in ongoing cloud projects.
+- **Adopt event-driven decoupling:** Replace blocking synchronous calls with asynchronous messaging where workflows benefit from buffering and retries.
+- **Leverage serverless compute:** Prototype and deploy suitable event-driven workloads using **AWS Lambda** (such as automated processing pipelines).
+- **Integrate Amazon Q Developer:** Incorporate AI-assisted coding and refactoring into daily development workflows to improve engineering velocity.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Participating in the **AWS Cloud & AI Day Hanoi – Watch Party: Ho Chi Minh City** (featuring the *GenAI-Powered App-DB Modernization* session) provided a comprehensive perspective on modernizing legacy applications and databases with cloud-native architectures and AI tooling.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Insights from AWS Specialists
+- AWS leaders and solutions architects shared battle-tested **best practices** for modern application design.
+- Real-world walkthroughs clarified how **Domain-Driven Design (DDD)** and **Event-Driven Architecture** scale effectively in production systems.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+#### Practical Architectural Exposure
+- Following the **event storming** walkthrough helped me visualize how business workflows translate directly into domain events.
+- Gained clearer mental models for decomposing **microservices** and establishing **bounded contexts** to contain system complexity.
+- Deepened my understanding of trade-offs between **synchronous and asynchronous communication** across **pub/sub, point-to-point, and streaming** patterns.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### Exploring AI-Assisted Development
+- Explored how **Amazon Q Developer** supports every stage of the software lifecycle from initial design to maintenance.
+- Saw how automated **code transformation** and serverless execution with **AWS Lambda** reduce boilerplate effort and speed up delivery.
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+#### Community Exchange and Perspectives
+- Watching and discussing the sessions alongside peers in Ho Chi Minh City reinforced the importance of cultivating a **ubiquitous language** between product and engineering roles.
+- Practical case studies underscored why a **business-first mindset** outperforms technology-driven over-engineering.
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+#### Core Lessons Learned
+- Combining DDD with event-driven patterns minimizes **tight coupling** while enhancing **scalability** and **resilience**.
+- Successful modernization requires a **phased roadmap** backed by clear **ROI metrics** rather than rushing full-system rewrites.
+- Integrating AI tools like **Amazon Q Developer** into daily engineering workflows delivers measurable gains in developer productivity.
 
-#### Some event photos
-*Add your event photos here*  
+### Some Event Photos
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+*Add your event photos here*
+
+> Overall, the event not only strengthened my technical foundation in serverless and event-driven design, but also reshaped how I think about domain modeling, incremental modernization, and cross-functional collaboration.

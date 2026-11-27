@@ -1,57 +1,45 @@
----
-title: "Week 8 Worklog"
-date: 2024-01-01
-weight: 1
-chapter: false
-pre: " <b> 1.8. </b> "
----
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
++++
+title = "Week 8 Worklog"
+date = 2026-11-02
+weight = 8
+chapter = false
+pre = "<b> 1.8. </b>"
++++
 
+# Week 8: Exploring CI/CD on AWS
 
-### Week 8 Objectives:
+## 1. Work Objectives
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Grasp the core principles of CI/CD (Continuous Integration, Continuous Delivery, and Continuous Deployment).
+- Understand how CI/CD streamlines and automates software building, testing, and release cycles.
+- Examine the suite of AWS developer tools supporting CI/CD, including CodeCommit, CodeBuild, CodeDeploy, and CodePipeline.
+- Learn how to integrate individual AWS services into a cohesive, automated deployment pipeline.
+- Complete the hands-on workshop guide and validate end-to-end pipeline execution.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+## 2. Tasks Performed
 
+| No. | Task Description | Start Date | Completion Date |
+|---|---|---|---|
+| 1 | Study core CI/CD concepts and distinguish among Continuous Integration, Continuous Delivery, and Continuous Deployment. | 02/11/2026 | 02/11/2026 |
+| 2 | Examine AWS CodeCommit and its role in hosting, versioning, and managing project source code. | 02/11/2026 | 02/11/2026 |
+| 3 | Study AWS CodeBuild, build environments, and how build phases are defined using `buildspec.yml`. | 02/11/2026 | 02/11/2026 |
+| 4 | Analyze AWS CodeDeploy and its automated application deployment workflow targeting Amazon EC2 instances. | 02/11/2026 | 02/11/2026 |
+| 5 | Explore AWS CodePipeline and how it orchestrates Source, Build, and Deploy stages into an automated workflow. | 02/11/2026 | 02/11/2026 |
+| 6 | Follow the lab guide to construct a CI/CD pipeline deploying an application to EC2, monitoring execution and verifying results. | 02/11/2026 | 02/11/2026 |
+| 7 | Practice tracking pipeline execution states, inspecting stage logs, and diagnosing root causes when a stage fails. | 02/11/2026 | 02/11/2026 |
 
-### Week 8 Achievements:
+## 3. Achievements
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+- Built a clear understanding of CI/CD objectives and how automating build, test, and release steps reduces manual deployment errors.
+- Clarified the distinct responsibilities of **AWS CodeCommit** for source control, **AWS CodeBuild** for compiling and packaging artifacts, and **AWS CodeDeploy** for automating application rollouts.
+- Understood how **AWS CodePipeline** acts as the central orchestrator coordinating transitions across pipeline stages.
+- Mapped out the end-to-end integration connecting CodeCommit, CodeBuild, CodeDeploy, and CodePipeline when deploying workloads onto Amazon EC2.
+- Gained practical experience monitoring pipeline runs, inspecting individual stage outputs, and reading failure logs to troubleshoot broken deployments.
+- Strengthened foundational knowledge of automated cloud delivery workflows on AWS.
 
-* Successfully created and configured an AWS Free Tier account.
+## 4. References
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- [AWS Cloud Journey – CodePipeline Workshop for EC2 Deployment](https://000023.awsfcaj.com/)
+- [AWS CodePipeline Documentation](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
+- [AWS CodeBuild Documentation](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
+- [AWS CodeDeploy Documentation](https://docs.aws.amazon.com/codedeploy/latest/userguide/welcome.html)

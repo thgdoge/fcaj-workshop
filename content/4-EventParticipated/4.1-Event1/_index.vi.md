@@ -1,125 +1,63 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch: Buildrathon Kickoff – Code The Future With CMC Global
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### I. Tổng quan sự kiện
 
-### Mục Đích Của Sự Kiện
+Sáng ngày 26/09/2026, mình đã tham dự sự kiện khởi động **Buildrathon 2026** — một dấu mốc trọng tâm nằm trong khuôn khổ chương trình **First Cloud AI Journey (FCAJ)**. Chương trình diễn ra tại Bitexco Financial Tower (thường được gọi vui là "Tòa tháp Avengers của TP.HCM"), do **AWS** và **CMC Global** đồng tổ chức với chủ đề *"Code The Future With CMC Global"* (Kiến tạo tương lai cùng CMC Global).
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+### II. Mục đích của sự kiện
 
-### Danh Sách Diễn Giả
+* Mở ra không gian kết nối trực tiếp giữa sinh viên, cộng đồng học công nghệ với đội ngũ chuyên gia giàu kinh nghiệm từ AWS và CMC Global.
+* Truyền cảm hứng chuyển dịch tư duy từ việc tiếp thu lý thuyết đơn thuần sang bắt tay xây dựng các sản phẩm thực tế có giá trị ứng dụng cao.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+### III. Danh sách diễn giả
 
-### Nội Dung Nổi Bật
+* **Anh Lữ Thiện (Thien Lu):** Quản lý chương trình FCAJ.
+* **Anh Bùi Trường (Truong Bui):** Trưởng nhóm kỹ thuật (Tech Lead) tại CMC Global.
+* **Anh Phạm Văn Phong (Phong Pham):** Quản lý chương trình FCAJ.
+* Cùng sự hỗ trợ điều phối từ anh **Nguyễn Gia Hùng**.
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+### IV. Nội dung nổi bật
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+* **Mô hình hành trình dài hạn:** Khác với những cuộc thi hackathon ngắn ngày thông thường, Buildrathon 2026 được thiết kế như một chặng đường rèn luyện chuyên sâu kéo dài suốt 6 tháng.
+* **Bám sát bài toán thực tiễn:** Trọng tâm của cuộc thi là vận dụng dịch vụ AWS Cloud và AI để giải quyết trực tiếp 5 đề bài dự án gắn với nhu cầu thực tế.
+* **Thông điệp cốt lõi:** Không dừng lại ở việc học Cloud và AI để tích lũy kiến thức trên giấy — hãy tạo ra sản phẩm chạy được, tìm kiếm những người đồng đội gắn bó lâu dài và khẳng định dấu ấn cá nhân trong ngành công nghệ.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+### V. Những gì học được
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+* **Tư duy thực chiến:** Nhận thức rõ ràng rằng kiến thức kỹ thuật chỉ thực sự phát huy giá trị khi được đưa vào giải quyết các bài toán vận hành và nghiệp vụ cụ thể.
+* **Sức mạnh gắn kết cộng đồng:** Tinh thần chủ động và bền bỉ từ chính cộng đồng **Xóm Data** — khi vượt qua sự e dè ban đầu để quy tụ thành công 6 đội thi với 30 thành viên tham gia.
+* **Kỹ năng kết nối liên nhóm (Networking):** Thấy rõ lợi ích từ việc mở rộng giao lưu giữa các cộng đồng học tập, tiêu biểu là sự kết nối bền chặt giữa Xóm Data và nhóm **The Brotherhood** thuộc FCAJ.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+### VI. Ứng dụng vào công việc và dự án
 
-#### Domain-Driven Design (DDD)
+* **Triển khai sản phẩm thực tế:** Vận dụng trực tiếp các dịch vụ AWS và AI đã học vào khâu phân tích yêu cầu, thiết kế kiến trúc và phát triển 5 dự án xuyên suốt lộ trình 6 tháng.
+* **Điều phối và làm việc nhóm:** Thiết lập quy trình phối hợp công việc mạch lạc giữa 30 thành viên của Xóm Data, duy trì tinh thần chủ động và hỗ trợ lẫn nhau trong suốt quá trình thi đấu.
+* **Mở rộng mạng lưới hỗ trợ kỹ thuật:** Tiếp tục duy trì trao đổi chuyên môn với The Brotherhood cùng các chuyên gia AWS để tham vấn giải pháp mỗi khi gặp vướng mắc kỹ thuật.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### VII. Trải nghiệm trong sự kiện
 
-#### Event-Driven Architecture
+Buổi lễ khởi động tại Bitexco mang lại nhiều cảm xúc hứng khởi và tự hào:
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+* **Không gian chuyên nghiệp:** Việc tổ chức chương trình tại một trong những tòa nhà biểu tượng của TP.HCM tạo nên bầu không khí trang trọng, tiếp thêm động lực cho các đội thi.
+* **Góc nhìn định hướng rõ nét:** Những chia sẻ thực tế từ các chuyên gia CMC Global và AWS giúp mình định hình rõ hơn lộ trình phát triển năng lực nghề nghiệp.
+* **Tinh thần đồng đội:** Mình cảm thấy rất tự hào khi đồng hành cùng 30 anh em Xóm Data, đặc biệt trân trọng những khung hình kỷ niệm do **Lê Tú Bảo Châu** ghi lại, sự kết nối nhiệt tình từ anh **Danh Hoàng Hiếu Nghị** cùng những kỳ vọng đầy tâm huyết của **Tú Nguyễn** đã tiếp thêm ngọn lửa quyết tâm cho cả tập thể.
 
-#### Compute Evolution
+### VIII. Bài học rút ra
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+* **Dám bước ra khỏi vùng an toàn:** Những bước tiến đáng giá thường bắt đầu từ việc gạt bỏ tâm lý do dự để đón nhận thử thách mới, giống như cách Xóm Data tự tin thành lập 6 đội tranh tài.
+* **Hành trình công nghệ gắn liền với con người:** Dù làm việc với Cloud hay AI, yếu tố then chốt quyết định thành công vẫn là những người đồng đội tận tâm, sẵn sàng sát cánh trên chặng đường dài.
+* **Học đi đôi với hành:** Kiến thức sẽ nhanh chóng mai một nếu thiếu môi trường cọ xát thực tế; Buildrathon chính là bệ phóng lý tưởng để hiện thực hóa tư duy này.
 
-#### Amazon Q Developer
+### IX. Một số hình ảnh tại sự kiện
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+![CMC](/images/CMC.jpg)
 
-### Những Gì Học Được
-
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+> Nhìn chung, sự kiện khởi động không chỉ bổ sung kiến thức chuyên môn mà còn giúp mình đổi mới tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả giữa các nhóm phát triển.

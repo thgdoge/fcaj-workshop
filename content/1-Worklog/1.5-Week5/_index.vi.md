@@ -1,59 +1,42 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững kiến trúc tổng thể và vai trò quản trị tự động của Amazon Relational Database Service (RDS).
+- Tìm hiểu các hệ quản trị cơ sở dữ liệu (Database Engines) được Amazon RDS hỗ trợ.
+- Thành thạo quy trình khởi tạo và cấu hình thông số cho một RDS DB Instance.
+- Hiểu rõ cơ chế kết nối mạng, kiểm soát truy cập và bảo mật cơ sở dữ liệu trên đám mây.
+- Nghiên cứu các tính năng sao lưu tự động, tạo snapshot và phục hồi dữ liệu theo mốc thời gian.
+- Thực hành triển khai, kết nối và quản lý vòng đời cơ sở dữ liệu quan hệ trên AWS.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu tổng quan về Amazon Relational Database Service (RDS) trong vận hành cơ sở dữ liệu đám mây.<br>- Khảo sát các Database Engines được hỗ trợ gồm MySQL, PostgreSQL, MariaDB và Microsoft SQL Server.<br>- So sánh mô hình quản lý trên Amazon RDS với việc tự cài đặt và vận hành database trên EC2. | 12/10/2026 | 12/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/) |
+| 2 | - Phân tích các thành phần cấu hình cốt lõi của một RDS DB Instance.<br>- Tìm hiểu DB Instance Class, Storage Type, Allocated Storage và Database Port.<br>- Nắm rõ tiêu chí lựa chọn Database Engine cùng phiên bản phù hợp.<br>- Đối chiếu hai mô hình triển khai Single-AZ và Multi-AZ. | 12/10/2026 | 12/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/) |
+| 2 | - Nghiên cứu phương thức kết nối tới RDS DB Instance.<br>- Hiểu rõ vai trò phối hợp của VPC, DB Subnet Group và Security Group trong việc kiểm soát luồng truy cập.<br>- Thiết lập Inbound Rules giới hạn nguồn kết nối tới Database Port.<br>- Thực hành kiểm tra kết nối từ máy khách hoặc ứng dụng tới cơ sở dữ liệu. | 12/10/2026 | 12/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/) |
+| 2 | - Khảo sát các tính năng sao lưu và khôi phục thảm họa của Amazon RDS.<br>- Phân biệt Automated Backups, Manual Snapshots và Point-in-Time Recovery (PITR).<br>- Tìm hiểu ý nghĩa của thiết lập Backup Retention Period.<br>- Đánh giá vai trò của sao lưu trong việc bảo toàn dữ liệu và duy trì tính liên tục của hệ thống. | 12/10/2026 | 12/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/) |
+| 2 | - Thực hành khởi tạo một RDS DB Instance trên AWS.<br>- Cấu hình Database Engine, Instance Class, Storage và thông số Connectivity.<br>- Kết nối tới cơ sở dữ liệu và kiểm thử hoạt động truy vấn.<br>- Thực hành điều chỉnh cấu hình, tạo Manual Snapshot và quản lý trạng thái DB Instance.<br>- Dừng hoặc xóa tài nguyên sau khi hoàn tất bài thực hành để tránh phát sinh chi phí ngoài ý muốn. | 12/10/2026 | 12/10/2026 | [Amazon RDS Workshop](https://000005.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+Trong tuần thực tập thứ năm, mình tập trung nghiên cứu **Amazon Relational Database Service (RDS)** — dịch vụ cơ sở dữ liệu quan hệ được AWS quản lý toàn diện. Nội dung học tập và thực hành giúp mình thấy rõ cách RDS giảm tải đáng kể khối lượng công việc vận hành như cấp phát hạ tầng, vá lỗi phiên bản và bảo trì định kỳ so với việc tự cài đặt hệ quản trị cơ sở dữ liệu trên máy chủ EC2.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+Trước tiên, mình khảo sát các hệ quản trị cơ sở dữ liệu phổ biến được RDS hỗ trợ gồm **MySQL, PostgreSQL, MariaDB và Microsoft SQL Server**. Việc đối chiếu giữa mô hình dịch vụ quản lý RDS và tự triển khai trên EC2 giúp mình hiểu rõ sự đánh đổi giữa quyền kiểm soát hệ điều hành và khả năng tự động hóa vận hành.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+Tiếp đó, mình đi sâu phân tích các thông số cấu hình của một **RDS DB Instance** như **Instance Class, Storage Type, Allocated Storage và Database Port**. Khi so sánh hai kiến trúc triển khai **Single-AZ** và **Multi-AZ**, mình nắm được cơ chế đồng bộ dữ liệu dự phòng của Multi-AZ giúp nâng cao tính sẵn sàng và tự động chuyển đổi dự phòng (failover) khi xảy ra sự cố hạ tầng.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+Cô lập mạng và kiểm soát truy cập là một trọng tâm quan trọng khác trong tuần. Thông qua việc tìm hiểu mối liên kết giữa **VPC, DB Subnet Group và Security Group**, mình củng cố nguyên tắc đặt cơ sở dữ liệu trong các subnet riêng tư và siết chặt **Inbound Rules** để chỉ cho phép những máy chủ ứng dụng hoặc máy khách hợp lệ kết nối tới Database Port.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+Về khả năng bảo vệ và phục hồi dữ liệu, mình nghiên cứu ba cơ chế chính trên RDS gồm **Automated Backups, Manual Snapshots và Point-in-Time Recovery (PITR)**. Việc nắm rõ cách thiết lập **Backup Retention Period** quyết định khoảng thời gian có thể khôi phục giúp mình hình dung rõ phương án xây dựng chính sách sao lưu an toàn cho hệ thống thực tế.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
+Cuối cùng, mình trực tiếp thực hành khởi tạo một RDS DB Instance, kiểm thử kết nối từ client, thao tác tạo Manual Snapshot, chỉnh sửa cấu hình và dọn dẹp tài nguyên sau khi hoàn thành để tối ưu chi phí sử dụng.
 
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+Khép lại tuần thứ năm, mình đã nắm vững quy trình triển khai, bảo mật và vận hành cơ sở dữ liệu quan hệ trên AWS — tạo nền tảng dữ liệu vững chắc để xây dựng các kiến trúc ứng dụng hoàn chỉnh ở những tuần tiếp theo.

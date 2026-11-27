@@ -1,40 +1,42 @@
----
+﻿---
 title: "Tự đánh giá"
-date: 2024-01-01
+date: 2026-11-27
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Kỳ thực tập tại chương trình **First Cloud AI Journey (FCAJ)** từ ngày **14/09/2026 đến ngày 14/12/2026** đã mang lại cho tôi cơ hội quý giá để đối chiếu và vận dụng kiến thức chuyên ngành trên giảng đường vào môi trường triển khai thực tế.
 
-Trong suốt thời gian thực tập tại **[Tên công ty/tổ chức]** từ **[ngày bắt đầu]** đến **[ngày kết thúc]**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  
-Tôi đã tham gia **[mô tả ngắn gọn dự án hoặc công việc chính]**, qua đó cải thiện kỹ năng **[liệt kê kỹ năng: lập trình, phân tích, viết báo cáo, giao tiếp…]**.  
+Xuyên suốt ba tháng thực tập, tôi đã trực tiếp hoàn thành các bài lab thực hành chuyên sâu trên AWS, thiết kế và triển khai kiến trúc đám mây serverless, đồng thời cùng nhóm xây dựng và đưa ứng dụng thực tế (**Trust Check**) vào vận hành, song song với việc duy trì đều đặn các bài blog kỹ thuật và nhật ký công việc (worklog) hàng tuần. Hành trình này giúp tôi nắm vững vòng đời phát triển và phát hành ứng dụng trên nền tảng đám mây, tích lũy nhiều kinh nghiệm thực chiến. Cụ thể, tôi đã cải thiện rõ rệt khả năng làm việc với các dịch vụ AWS, quản lý mã nguồn bằng Git/GitHub và biên soạn tài liệu kỹ thuật chuẩn mực, bên cạnh các kỹ năng mềm thiết yếu như quản lý thời gian, phối hợp nhóm, giao tiếp chuyên nghiệp và tự nghiên cứu độc lập. Đặc biệt, tôi đã rèn luyện được tư duy chủ động tiếp cận công nghệ mới và linh hoạt xử lý các sự cố phát sinh trong quá trình triển khai.
 
-Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy, và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.
+Về tác phong làm việc, tôi luôn đề cao tinh thần trách nhiệm, hoàn thành đúng hạn các đầu việc được giao, tuân thủ nghiêm túc quy định chung và tích cực hỗ trợ đồng đội để nâng cao hiệu quả chung của cả nhóm.
 
-Để phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
+Để nhìn nhận khách quan và toàn diện quá trình rèn luyện của bản thân, tôi xin tự đánh giá theo 12 tiêu chí dưới đây:
 
+| STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| 1 | **Kiến thức và kỹ năng chuyên môn** | Nắm chắc kiến thức nền tảng, vận dụng hiệu quả vào thực tế, sử dụng thành thạo công cụ và đảm bảo chất lượng đầu ra | ☐ | ✅ | ☐ |
+| 2 | **Khả năng tiếp thu và học hỏi** | Tiếp thu nhanh kiến thức mới và thích ứng kịp thời với các dịch vụ, công nghệ hiện đại trên AWS | ✅ | ☐ | ☐ |
+| 3 | **Tính chủ động trong công việc** | Tự giác tìm tòi giải pháp và chủ động đảm nhận công việc mà không phụ thuộc vào hướng dẫn từng bước | ✅ | ☐ | ☐ |
+| 4 | **Tinh thần trách nhiệm** | Hoàn thành nhiệm vụ đúng tiến độ cam kết và giữ vững chất lượng sản phẩm | ✅ | ☐ | ☐ |
+| 5 | **Tính kỷ luật và tác phong** | Tuân thủ nghiêm túc thời gian biểu, văn hóa tổ chức và quy trình làm việc của nhóm | ✅ | ☐ | ☐ |
+| 6 | **Tinh thần cầu tiến** | Cởi mở đón nhận góp ý từ mentor và đồng đội để không ngừng hoàn thiện năng lực | ✅ | ☐ | ☐ |
+| 7 | **Kỹ năng giao tiếp** | Trình bày ý tưởng rõ ràng, mạch lạc và báo cáo tiến độ công việc ngắn gọn, minh bạch | ✅ | ☐ | ☐ |
+| 8 | **Tinh thần hợp tác nhóm** | Phối hợp nhịp nhàng với các thành viên và tích cực đóng góp vào mục tiêu chung của dự án | ✅ | ☐ | ☐ |
+| 9 | **Ứng xử chuyên nghiệp** | Duy trì thái độ chuẩn mực, tôn trọng mentor, đồng nghiệp và môi trường làm việc | ✅ | ☐ | ☐ |
+| 10 | **Tư duy giải quyết vấn đề** | Xác định đúng nguyên nhân gốc rễ, tư duy phân tích logic và đề xuất phương án khắc phục khả thi | ✅ | ☐ | ☐ |
+| 11 | **Đóng góp cho dự án / tổ chức** | Tạo ra kết quả thực tế cho dự án, đề xuất cải tiến kiến trúc và được tập thể ghi nhận | ✅ | ☐ | ☐ |
+| 12 | **Đánh giá tổng thể** | Đánh giá toàn diện về thái độ, hiệu suất làm việc và kết quả đạt được xuyên suốt kỳ thực tập | ✅ | ☐ | ☐ |
 
-| STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
-| 1   | **Kiến thức và kỹ năng chuyên môn** | Hiểu biết về ngành, áp dụng kiến thức vào thực tế, kỹ năng sử dụng công cụ, chất lượng công việc | ✅   | ☐   | ☐          |
-| 2   | **Khả năng học hỏi**                | Tiếp thu kiến thức mới, học hỏi nhanh                                                            | ☐   | ✅   | ☐          |
-| 3   | **Chủ động**                        | Tự tìm hiểu, nhận nhiệm vụ mà không chờ chỉ dẫn                                                  | ✅   | ☐   | ☐          |
-| 4   | **Tinh thần trách nhiệm**           | Hoàn thành công việc đúng hạn, đảm bảo chất lượng                                                | ✅   | ☐   | ☐          |
-| 5   | **Kỷ luật**                         | Tuân thủ giờ giấc, nội quy, quy trình làm việc                                                   | ☐   | ☐   | ✅          |
-| 6   | **Tính cầu tiến**                   | Sẵn sàng nhận feedback và cải thiện bản thân                                                     | ☐   | ✅   | ☐          |
-| 7   | **Giao tiếp**                       | Trình bày ý tưởng, báo cáo công việc rõ ràng                                                     | ☐   | ✅   | ☐          |
-| 8   | **Hợp tác nhóm**                    | Làm việc hiệu quả với đồng nghiệp, tham gia nhóm                                                 | ✅   | ☐   | ☐          |
-| 9   | **Ứng xử chuyên nghiệp**            | Tôn trọng đồng nghiệp, đối tác, môi trường làm việc                                              | ✅   | ☐   | ☐          |
-| 10  | **Tư duy giải quyết vấn đề**        | Nhận diện vấn đề, đề xuất giải pháp, sáng tạo                                                    | ☐   | ✅   | ☐          |
-| 11  | **Đóng góp vào dự án/tổ chức**      | Hiệu quả công việc, sáng kiến cải tiến, ghi nhận từ team                                         | ✅   | ☐   | ☐          |
-| 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ✅   | ☐   | ☐          |
+### Định hướng cải thiện
 
-### Cần cải thiện
+Bên cạnh những kết quả tích cực đã đạt được, tôi nhận thấy bản thân vẫn cần tiếp tục trau dồi ở một số khía cạnh sau:
 
-* Nâng cao tính kỹ luật, chấp hành nghiêm chỉnh nội quy của công ty hoặc bất kỳ trong một tổ chức nào
-* Cải thiện trong cách tư duy giải quyết vấn đề
-* Học cách giao tiếp tốt hơn trong giao tiếp hằng ngày và trong công việc, xử lý tình huống
+* **Nâng cao kỹ năng giao tiếp kỹ thuật chuyên sâu:** Rèn luyện sự tự tin và mạch lạc hơn khi thuyết trình giải pháp kiến trúc cũng như thảo luận các vấn đề bảo mật phức tạp cùng đội ngũ.
+* **Mở rộng tư duy phân tích đa chiều:** Nâng cao khả năng đánh giá nhiều phương án thiết kế và kịch bản biên trước khi triển khai vào thực tế.
+* **Đào sâu kiến thức chuyên ngành Cloud:** Tiếp tục nghiên cứu các dịch vụ AWS nâng cao về bảo mật, tự động hóa và AI nhằm đáp ứng các yêu cầu kỹ thuật khắt khe hơn trong tương lai.
+* **Chuẩn hóa tài liệu kỹ thuật:** Hoàn thiện cách tổ chức bố cục, trình bày trực quan và súc tích để tài liệu đạt chuẩn chuyên nghiệp cao hơn.
+* **Tối ưu hóa quản lý thời gian:** Cải thiện phương pháp sắp xếp mức độ ưu tiên nhằm xử lý đồng thời nhiều đầu việc lập trình, kiểm thử và viết tài liệu mà vẫn đảm bảo chất lượng.
+
+Nhìn chung, kỳ thực tập tại **First Cloud AI Journey** là một dấu mốc ý nghĩa đối với sự trưởng thành của bản thân. Chương trình không chỉ củng cố vững chắc nền tảng chuyên môn về Điện toán đám mây mà còn rèn giũa cho tôi tác phong làm việc chuyên nghiệp, tinh thần tự học bền bỉ và khả năng thích ứng linh hoạt trong môi trường doanh nghiệp — tạo bệ phóng vững chắc cho chặng đường phát triển sự nghiệp Cloud và An toàn thông tin sắp tới.

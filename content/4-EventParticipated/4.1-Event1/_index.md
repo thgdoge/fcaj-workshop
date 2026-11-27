@@ -1,126 +1,63 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Summary Report: Buildrathon 2026 Kick-Off Event – First Cloud AI Journey
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### I. Event Overview
 
-### Event Objectives
+On the morning of September 26, 2026, I attended the **Buildrathon 2026 Kick-Off Event**, a flagship milestone within the **First Cloud AI Journey (FCAJ)** program. Hosted at Bitexco Financial Tower—affectionately nicknamed Ho Chi Minh City's "Avengers Tower"—the session was jointly organized by **AWS** and **CMC Global** under the theme *"Code The Future With CMC Global."*
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+### II. Purpose of the Event
 
-### Speakers
+* Foster direct networking and collaboration among students, cloud learners, and senior engineers from AWS and CMC Global.
+* Inspire participants to shift from passive theoretical study toward building practical, value-driven software products.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+### III. List of Speakers
 
-### Key Highlights
+* **Mr. Thien Lu:** FCAJ Program Manager.
+* **Mr. Truong Bui:** Tech Lead at CMC Global.
+* **Mr. Phong Pham:** FCAJ Program Manager.
+* Supported by event coordination from **Mr. Nguyen Gia Hung**.
 
-#### Identifying the drawbacks of legacy application architecture
+### IV. Key Highlights
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+* **Long-term, hands-on format:** Unlike short-lived weekend hackathons, Buildrathon 2026 is structured as an intensive six-month development journey.
+* **Real-world engineering focus:** Participants apply AWS Cloud and AI services directly to solve five practical industry problem statements.
+* **Core takeaway message:** Look beyond learning Cloud and AI purely for theoretical knowledge—focus on shipping real products, finding committed long-term teammates, and creating tangible impact in the tech ecosystem.
 
-#### Transitioning to modern application architecture – Microservices
+### V. Key Takeaways
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+* **Execution-Driven Mindset:** Technical skills only demonstrate their real value when applied to address concrete business and engineering challenges.
+* **Strength of Community:** Watching the **Xóm Data** community overcome initial hesitation to mobilize 6 teams totaling 30 members highlighted how collective determination drives momentum.
+* **Cross-Community Networking:** Establishing strong, ongoing ties between Xóm Data and **The Brotherhood** study group under FCAJ underscored the value of peer collaboration across different learning communities.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+### VI. Application to Work and Projects
 
-#### Domain-Driven Design (DDD)
+* **End-to-end solution delivery:** Leveraging AWS Cloud and AI architectures to analyze requirements, design systems, and build five real-world projects over the six-month program timeline.
+* **Team coordination and workflow:** Establishing clear collaboration and task-tracking habits across Xóm Data's 30 members to sustain accountability and peer support throughout the competition.
+* **Ecosystem collaboration:** Maintaining active communication with The Brotherhood and AWS mentors to exchange architectural feedback and resolve technical roadblocks efficiently.
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+### VII. Event Experience
 
-#### Event-Driven Architecture
+Attending the kick-off ceremony at Bitexco Financial Tower was both energizing and memorable:
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+* **Inspiring venue:** Gathering at one of Ho Chi Minh City's landmark towers created a professional atmosphere that motivated every participating team.
+* **Career clarity:** Hearing firsthand perspectives from CMC Global and AWS practitioners provided sharper direction for my long-term technical growth.
+* **Camaraderie and support:** Standing alongside 30 teammates from Xóm Data was a proud moment, made even more memorable by the team photos captured by **Le Tu Bao Chau**, the program introduction from **Mr. Danh Hoang Hieu Nghi**, and the ambitious encouragement from **Tu Nguyen** that energized the entire group.
 
-#### Compute Evolution
+### VIII. Lessons Learned
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+* **Step beyond your comfort zone:** Meaningful progress begins when teams set aside self-doubt and take on ambitious challenges—just as Xóm Data stepped forward to form six competing squads.
+* **Technology succeeds through people:** Whether architecting on the cloud or building AI workflows, lasting success depends on dedicated teammates willing to support one another over the long haul.
+* **Pair study with real execution:** Concepts fade quickly without hands-on application; Buildrathon offers an ideal proving ground to turn cloud theory into working software.
 
-#### Amazon Q Developer
+### IX. Some Event Photos
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+![CMC](/images/CMC.jpg)
 
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, the kick-off event delivered far more than technical insights—it reshaped how I approach product design, cloud system modernization, and cross-team collaboration.

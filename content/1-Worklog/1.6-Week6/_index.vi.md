@@ -1,58 +1,42 @@
 ---
 title: "Worklog Tuần 6"
-date: 2024-01-01
-weight: 1
+date: 2026-10-19
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững vai trò và cơ chế điều phối lưu lượng của Elastic Load Balancing (ELB).
+- Phân biệt các loại Load Balancer trên AWS, trọng tâm là Application Load Balancer (ALB).
+- Hiểu rõ nguyên lý hoạt động của Target Groups và cơ chế kiểm tra sức khỏe Health Checks.
+- Nắm bắt cơ chế tự động mở rộng và thu hẹp tài nguyên tính toán thông qua EC2 Auto Scaling.
+- Tìm hiểu cách thiết lập Launch Templates và các chính sách Scaling Policies.
+- Thực hành triển khai hệ thống EC2 tích hợp Application Load Balancer và Auto Scaling Group.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu tổng quan về Elastic Load Balancing (ELB) và cơ chế phân tán lưu lượng truy cập qua nhiều máy chủ.<br>- Khảo sát các dòng Load Balancer trên AWS cùng đặc điểm vận hành của từng loại.<br>- So sánh Application Load Balancer (ALB), Network Load Balancer (NLB) và Gateway Load Balancer (GWLB). | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
+| 2 | - Nghiên cứu kiến trúc và luồng điều hướng yêu cầu của Application Load Balancer (ALB).<br>- Tìm hiểu vai trò của Listener, Listener Rules và Target Groups.<br>- Hiểu cách ALB tiếp nhận và định tuyến lưu lượng HTTP/HTTPS tới các EC2 Instances.<br>- Thực hành cấu hình Target Group và đăng ký các EC2 Instances làm Targets. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
+| 2 | - Tìm hiểu cơ chế kiểm tra sức khỏe Health Checks của Target Groups.<br>- Khảo sát các trạng thái hoạt động của từng Target được đăng ký.<br>- Hiểu cách Load Balancer phát hiện và cô lập các máy chủ gặp sự cố để tránh gián đoạn dịch vụ.<br>- Thực hành theo dõi trạng thái Health Check của các EC2 Instances. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
+| 2 | - Tìm hiểu tổng quan về dịch vụ EC2 Auto Scaling.<br>- Phân tích các tham số dung lượng của Auto Scaling Group gồm Minimum Capacity, Desired Capacity và Maximum Capacity.<br>- Nghiên cứu Launch Templates trong việc chuẩn hóa thông số khởi tạo EC2 Instances.<br>- Làm rõ mối liên kết giữa Auto Scaling Group và Load Balancer. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
+| 2 | - Khảo sát các loại Scaling Policies và ngưỡng chỉ số kích hoạt mở rộng hoặc thu hẹp tài nguyên.<br>- Tìm hiểu Target Tracking Scaling cùng các chỉ số giám sát liên quan.<br>- Thực hành kết hợp Auto Scaling Group với Application Load Balancer.<br>- Kiểm thử khả năng tự động co giãn số lượng máy chủ và phân phối lưu lượng khi tải thay đổi. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+Trong tuần thực tập thứ sáu, mình tập trung nghiên cứu **Elastic Load Balancing (ELB)** và **EC2 Auto Scaling** — hai dịch vụ nền tảng giúp phân phối lưu lượng đồng đều và tự động điều chỉnh năng lực tính toán theo nhu cầu thực tế trên AWS.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+Trước tiên, mình tìm hiểu cách Elastic Load Balancing chia tải lưu lượng truy cập đến nhiều máy chủ backend nhằm loại bỏ điểm lỗi đơn lẻ. Việc đối chiếu giữa **Application Load Balancer (ALB)**, **Network Load Balancer (NLB)** và **Gateway Load Balancer (GWLB)** giúp mình phân biệt rõ tầng mạng hoạt động cũng như bài toán ứng dụng phù hợp cho từng loại.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+Đi sâu vào **Application Load Balancer (ALB)**, mình nghiên cứu cơ chế xử lý lưu lượng HTTP/HTTPS ở tầng ứng dụng thông qua **Listener, Listener Rules và Target Groups**. Quá trình thực hành tạo Target Group và đăng ký các EC2 Instances giúp mình nắm vững cách ALB đánh giá quy tắc và chuyển tiếp yêu cầu tới đúng nhóm máy chủ đích.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
+Khía cạnh đảm bảo độ tin cậy dẫn tới nội dung về **Health Checks**. Hiểu rõ cách Target Group gửi các kiểm tra định kỳ để theo dõi tình trạng từng Target — và cách Load Balancer tự động ngắt lưu lượng tới các máy chủ không phản hồi cho đến khi phục hồi — cho thấy rõ vai trò của ELB trong việc nâng cao khả năng chịu lỗi của hệ thống.
 
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
+Song song với cân bằng tải, mình tìm hiểu **EC2 Auto Scaling** cùng ba mốc quản lý dung lượng: **Minimum Capacity, Desired Capacity và Maximum Capacity**. Bên cạnh đó, việc nghiên cứu **Launch Templates** giúp mình hiểu cách đóng gói sẵn cấu hình mẫu (AMI, Instance Type, Key Pair, Security Group) để Auto Scaling Group có thể tự động khởi tạo thêm máy chủ đồng nhất mỗi khi cần mở rộng.
 
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+Cuối cùng, mình tìm hiểu **Scaling Policies**, trọng tâm là **Target Tracking Scaling**, để nắm cơ chế tự động tăng hoặc giảm số lượng máy chủ dựa trên chỉ số giám sát. Qua bài thực hành kết hợp Auto Scaling Group với Application Load Balancer, mình quan sát được cách các máy chủ mới tạo tự động gia nhập Target Group để gánh tải khi lưu lượng tăng và tự thu hồi khi tải giảm.
 
-
+Khép lại tuần thứ sáu, mình đã nắm vững phương pháp xây dựng kiến trúc có khả năng cân bằng tải và tự động mở rộng linh hoạt trên AWS — tạo cơ sở quan trọng để triển khai các hệ thống đạt tính sẵn sàng cao trong những tuần tiếp theo.
