@@ -13,23 +13,23 @@ chapter: false
 {{% /notice %}}
 
 ### Student Information:
-&emsp; **Full Name:** Nguyen Van A
+&emsp; **Full Name:** Huynh Tan Dat
 
-&emsp; **Phone Number:** 0989888999 
+&emsp; **Phone Number:** 0933802538 
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** Kiemgio123@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** FPT University - HCM Campus
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** FA26
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 12/08/2025 to 12/11/2025
+&emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
 ![Your profile picture](/images/avatar.png)
 

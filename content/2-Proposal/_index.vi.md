@@ -1,108 +1,75 @@
 ---
-title: "Bản đề xuất"
-date: 2024-01-01
-weight: 2
-chapter: false
-pre: " <b> 2. </b> "
+title : "Đề xuất dự án"
+date : 2026-11-27
+weight : 2
+chapter : false
+pre : " <b> 2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
-Tại phần này, bạn cần tóm tắt các nội dung trong workshop mà bạn **dự tính** sẽ làm.
+# Hệ thống Phát hiện Lừa đảo trên AWS (Trust Check)
 
-# IoT Weather Platform for Lab Research  
-## Giải pháp AWS Serverless hợp nhất cho giám sát thời tiết thời gian thực  
+## 1. Tóm tắt & Đặt vấn đề
 
-### 1. Tóm tắt điều hành  
-IoT Weather Platform được thiết kế dành cho nhóm *ITea Lab* tại TP. Hồ Chí Minh nhằm nâng cao khả năng thu thập và phân tích dữ liệu thời tiết. Nền tảng hỗ trợ tối đa 5 trạm thời tiết, có khả năng mở rộng lên 10–15 trạm, sử dụng thiết bị biên Raspberry Pi kết hợp cảm biến ESP32 để truyền dữ liệu qua MQTT. Nền tảng tận dụng các dịch vụ AWS Serverless để cung cấp giám sát thời gian thực, phân tích dự đoán và tiết kiệm chi phí, với quyền truy cập giới hạn cho 5 thành viên phòng lab thông qua Amazon Cognito.  
+Tấn công lừa đảo (Phishing) tiếp tục là mối đe dọa an ninh mạng phổ biến thông qua website giả mạo, email lừa đảo và tệp đính kèm độc hại nhằm đánh cắp thông tin nhạy cảm hoặc phát tán mã độc. Nhiều công cụ hiện nay chủ yếu dựa vào danh sách đen hoặc luật tĩnh và không giải thích rõ lý do cảnh báo, khiến người dùng phổ thông khó đánh giá các mối đe dọa mới phát sinh.
 
-### 2. Tuyên bố vấn đề  
-*Vấn đề hiện tại*  
-Các trạm thời tiết hiện tại yêu cầu thu thập dữ liệu thủ công, khó quản lý khi có nhiều trạm. Không có hệ thống tập trung cho dữ liệu hoặc phân tích thời gian thực, và các nền tảng bên thứ ba thường tốn kém và quá phức tạp.  
+**Trust Check** là nền tảng phát hiện lừa đảo theo kiến trúc serverless hướng sự kiện trên Amazon Web Services (AWS). Người dùng có thể gửi **đường dẫn (URL)**, **nội dung email** hoặc **tệp tin** qua giao diện web để nhận về **Điểm tin cậy (Trust Score từ 0–100)** kèm mức phân loại rủi ro và giải thích cụ thể các dấu hiệu bất thường.
 
-*Giải pháp*  
-Nền tảng sử dụng AWS IoT Core để tiếp nhận dữ liệu MQTT, AWS Lambda và API Gateway để xử lý, Amazon S3 để lưu trữ (bao gồm data lake), và AWS Glue Crawlers cùng các tác vụ ETL để trích xuất, chuyển đổi, tải dữ liệu từ S3 data lake sang một S3 bucket khác để phân tích. AWS Amplify với Next.js cung cấp giao diện web, và Amazon Cognito đảm bảo quyền truy cập an toàn. Tương tự như Thingsboard và CoreIoT, người dùng có thể đăng ký thiết bị mới và quản lý kết nối, nhưng nền tảng này hoạt động ở quy mô nhỏ hơn và phục vụ mục đích sử dụng nội bộ. Các tính năng chính bao gồm bảng điều khiển thời gian thực, phân tích xu hướng và chi phí vận hành thấp.  
+## 2. Mục tiêu dự án
 
-*Lợi ích và hoàn vốn đầu tư (ROI)*  
-Giải pháp tạo nền tảng cơ bản để các thành viên phòng lab phát triển một nền tảng IoT lớn hơn, đồng thời cung cấp nguồn dữ liệu cho những người nghiên cứu AI phục vụ huấn luyện mô hình hoặc phân tích. Nền tảng giảm bớt báo cáo thủ công cho từng trạm thông qua hệ thống tập trung, đơn giản hóa quản lý và bảo trì, đồng thời cải thiện độ tin cậy dữ liệu. Chi phí hàng tháng ước tính 0,66 USD (theo AWS Pricing Calculator), tổng cộng 7,92 USD cho 12 tháng. Tất cả thiết bị IoT đã được trang bị từ hệ thống trạm thời tiết hiện tại, không phát sinh chi phí phát triển thêm. Thời gian hoàn vốn 6–12 tháng nhờ tiết kiệm đáng kể thời gian thao tác thủ công.  
+* **Phát hiện đa định dạng:** Hỗ trợ phân tích tự động URL, email và tệp tải lên bằng các mô-đun phát hiện chuyên biệt.
+* **Phương pháp phân tích lai:** Kết hợp luật heuristic, phân tích tĩnh, kiểm tra siêu dữ liệu/tên miền và đối chiếu các nguồn dữ liệu mối đe dọa bên ngoài (**VirusTotal**, **Google Safe Browsing**, **URLhaus**, **MalwareBazaar**, **RDAP**).
+* **Đánh giá rủi ro có giải thích:** Chuẩn hóa thang điểm **Trust Score (0–100)** kèm các lý do phát hiện cụ thể:
 
-### 3. Kiến trúc giải pháp  
-Nền tảng áp dụng kiến trúc AWS Serverless để quản lý dữ liệu từ 5 trạm dựa trên Raspberry Pi, có thể mở rộng lên 15 trạm. Dữ liệu được tiếp nhận qua AWS IoT Core, lưu trữ trong S3 data lake và xử lý bởi AWS Glue Crawlers và ETL jobs để chuyển đổi và tải vào một S3 bucket khác cho mục đích phân tích. Lambda và API Gateway xử lý bổ sung, trong khi Amplify với Next.js cung cấp bảng điều khiển được bảo mật bởi Cognito.  
+| Trust Score | Phân loại | Ý nghĩa |
+| :--- | :--- | :--- |
+| **80 – 100** | **SAFE (An toàn)** | Chưa phát hiện dấu hiệu đe dọa đáng kể qua các phương pháp kiểm tra hiện có. |
+| **50 – 79** | **SUSPICIOUS (Đáng ngờ)** | Phát hiện một số dấu hiệu rủi ro tiềm ẩn; cần xác minh thêm trước khi tương tác. |
+| **0 – 49** | **DANGEROUS (Nguy hiểm)** | Phát hiện dấu hiệu lừa đảo hoặc độc hại rõ ràng; không nên mở liên kết hoặc tệp. |
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+* **Kiến trúc Serverless trên AWS:** Ứng dụng các dịch vụ quản lý của AWS để xử lý bất đồng bộ, tách biệt khối lượng công việc, tự động mở rộng và giảm tải vận hành máy chủ.
+* **Tối ưu tài nguyên và chi phí:** Áp dụng bộ nhớ đệm DynamoDB kết hợp TTL để hạn chế quét lặp lại và giảm số lần gọi API bên ngoài.
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+## 3. Kiến trúc hệ thống đề xuất
 
-*Dịch vụ AWS sử dụng*  
-- *AWS IoT Core*: Tiếp nhận dữ liệu MQTT từ 5 trạm, mở rộng lên 15.  
-- *AWS Lambda*: Xử lý dữ liệu và kích hoạt Glue jobs (2 hàm).  
-- *Amazon API Gateway*: Giao tiếp với ứng dụng web.  
-- *Amazon S3*: Lưu trữ dữ liệu thô (data lake) và dữ liệu đã xử lý (2 bucket).  
-- *AWS Glue*: Crawlers lập chỉ mục dữ liệu, ETL jobs chuyển đổi và tải dữ liệu.  
-- *AWS Amplify*: Lưu trữ giao diện web Next.js.  
-- *Amazon Cognito*: Quản lý quyền truy cập cho người dùng phòng lab.  
+Toàn bộ tài nguyên AWS được triển khai tại vùng **Asia Pacific (Singapore) – `ap-southeast-1`**.
 
-*Thiết kế thành phần*  
-- *Thiết bị biên*: Raspberry Pi thu thập và lọc dữ liệu cảm biến, gửi tới IoT Core.  
-- *Tiếp nhận dữ liệu*: AWS IoT Core nhận tin nhắn MQTT từ thiết bị biên.  
-- *Lưu trữ dữ liệu*: Dữ liệu thô lưu trong S3 data lake; dữ liệu đã xử lý lưu ở một S3 bucket khác.  
-- *Xử lý dữ liệu*: AWS Glue Crawlers lập chỉ mục dữ liệu; ETL jobs chuyển đổi để phân tích.  
-- *Giao diện web*: AWS Amplify lưu trữ ứng dụng Next.js cho bảng điều khiển và phân tích thời gian thực.  
-- *Quản lý người dùng*: Amazon Cognito giới hạn 5 tài khoản hoạt động.  
+![Kiến trúc tổng quan hệ thống AWS Phishing Detection Engine](/images/1-introduce/architecture.png)
 
-### 4. Triển khai kỹ thuật  
-*Các giai đoạn triển khai*  
-Dự án gồm 2 phần — thiết lập trạm thời tiết biên và xây dựng nền tảng thời tiết — mỗi phần trải qua 4 giai đoạn:  
-1. *Nghiên cứu và vẽ kiến trúc*: Nghiên cứu Raspberry Pi với cảm biến ESP32 và thiết kế kiến trúc AWS Serverless (1 tháng trước kỳ thực tập).  
-2. *Tính toán chi phí và kiểm tra tính khả thi*: Sử dụng AWS Pricing Calculator để ước tính và điều chỉnh (Tháng 1).  
-3. *Điều chỉnh kiến trúc để tối ưu chi phí/giải pháp*: Tinh chỉnh (ví dụ tối ưu Lambda với Next.js) để đảm bảo hiệu quả (Tháng 2).  
-4. *Phát triển, kiểm thử, triển khai*: Lập trình Raspberry Pi, AWS services với CDK/SDK và ứng dụng Next.js, sau đó kiểm thử và đưa vào vận hành (Tháng 2–3).  
+### Các dịch vụ AWS cốt lõi
 
-*Yêu cầu kỹ thuật*  
-- *Trạm thời tiết biên*: Cảm biến (nhiệt độ, độ ẩm, lượng mưa, tốc độ gió), vi điều khiển ESP32, Raspberry Pi làm thiết bị biên. Raspberry Pi chạy Raspbian, sử dụng Docker để lọc dữ liệu và gửi 1 MB/ngày/trạm qua MQTT qua Wi-Fi.  
-- *Nền tảng thời tiết*: Kiến thức thực tế về AWS Amplify (lưu trữ Next.js), Lambda (giảm thiểu do Next.js xử lý), AWS Glue (ETL), S3 (2 bucket), IoT Core (gateway và rules), và Cognito (5 người dùng). Sử dụng AWS CDK/SDK để lập trình (ví dụ IoT Core rules tới S3). Next.js giúp giảm tải Lambda cho ứng dụng web fullstack.  
+| Dịch vụ AWS | Thành phần | Vai trò chính |
+| :--- | :--- | :--- |
+| **Amazon CloudFront & S3** | Lưu trữ Frontend | Phân phối giao diện web tĩnh (`HTML/CSS/JS`) qua HTTPS. |
+| **Amazon API Gateway** | HTTP API | Cung cấp endpoint `POST /scan` và `GET /scan/{job_id}`, cấu hình CORS và giới hạn lưu lượng (throttling). |
+| **AWS Lambda** | `IngestLambda` | Kiểm tra hợp lệ đầu vào, tra cứu cache, khởi tạo job `PENDING`, cấp S3 Presigned URL và đẩy tác vụ vào hàng đợi. |
+| **AWS Lambda** | `StatusLambda` | Truy vấn DynamoDB để trả về trạng thái xử lý hoặc kết quả quét đã hoàn tất. |
+| **Amazon SQS** | `phishing-fast-queue`, `phishing-file-queue`, `phishing-dlq` | Tách biệt khâu tiếp nhận và xử lý phân tích, phân luồng tác vụ nhẹ (URL/Email) riêng với phân tích tệp nặng và lưu thông điệp lỗi tại Dead-Letter Queue. |
+| **AWS Lambda** | `FastDetectWorker` & `FileDetectWorker` | Thực thi phân tích URL/Email (512 MB / 45s) và phân tích tĩnh tệp (1024 MB / 90s), truy vấn threat intelligence và chạy Scoring Engine tập trung. |
+| **Amazon DynamoDB** | `PhishingScanJobs` & `PhishingScanCache` | Lưu trạng thái/kết quả job (`job_id`) và lưu kết quả tái sử dụng (`target_hash`, TTL 24 giờ). |
+| **Amazon S3** | Raw Uploads & Audit Logs | Lưu tệp người dùng tải lên qua Presigned URL và lưu bản ghi kiểm toán (JSON). |
+| **AWS SSM Parameter Store, IAM & CloudWatch** | Bảo mật & Giám sát | Lưu trữ bảo mật API key, phân quyền tối thiểu theo IAM Role và ghi nhật ký thực thi Lambda. |
 
-### 5. Lộ trình & Mốc triển khai  
-- *Trước thực tập (Tháng 0)*: 1 tháng lên kế hoạch và đánh giá trạm cũ.  
-- *Thực tập (Tháng 1–3)*:  
-    - Tháng 1: Học AWS và nâng cấp phần cứng.  
-    - Tháng 2: Thiết kế và điều chỉnh kiến trúc.  
-    - Tháng 3: Triển khai, kiểm thử, đưa vào sử dụng.  
-- *Sau triển khai*: Nghiên cứu thêm trong vòng 1 năm.  
+## 4. Ước tính và tối ưu chi phí
 
-### 6. Ước tính ngân sách  
-Có thể xem chi phí trên [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01)  
-Hoặc tải [tệp ước tính ngân sách](../attachments/budget_estimation.pdf).  
+Với giả định tải **10.000 lượt quét/tháng** (8.000 lượt URL/Email và 2.000 lượt File) tại vùng `ap-southeast-1`, chi phí hạ tầng ước tính sơ bộ (chưa trừ AWS Free Tier và credit) là **$7,68/tháng**:
 
-*Chi phí hạ tầng*  
-- AWS Lambda: 0,00 USD/tháng (1.000 request, 512 MB lưu trữ).  
-- S3 Standard: 0,15 USD/tháng (6 GB, 2.100 request, 1 GB quét).  
-- Truyền dữ liệu: 0,02 USD/tháng (1 GB vào, 1 GB ra).  
-- AWS Amplify: 0,35 USD/tháng (256 MB, request 500 ms).  
-- Amazon API Gateway: 0,01 USD/tháng (2.000 request).  
-- AWS Glue ETL Jobs: 0,02 USD/tháng (2 DPU).  
-- AWS Glue Crawlers: 0,07 USD/tháng (1 crawler).  
-- MQTT (IoT Core): 0,08 USD/tháng (5 thiết bị, 45.000 tin nhắn).  
+| Dịch vụ AWS | Chi phí ước tính/tháng (USD) |
+| :--- | :--- |
+| Amazon DynamoDB (Provisioned: 2 bảng, mỗi bảng 5 RCU / 5 WCU) | $6,42 |
+| Amazon CloudWatch (1 GB log ingestion) | $0,73 |
+| AWS Lambda (60.000 lượt gọi, kiến trúc ARM64) | $0,35 |
+| Amazon S3 (lưu trữ trung bình 2 GB) | $0,11 |
+| Amazon API Gateway (50.000 yêu cầu HTTP API) | $0,05 |
+| Amazon SQS (50.000 yêu cầu) | $0,02 |
+| **Tổng chi phí ước tính** | **$7,68** |
 
-*Tổng*: 0,7 USD/tháng, 8,40 USD/12 tháng  
-- *Phần cứng*: 265 USD một lần (Raspberry Pi 5 và cảm biến).  
+**Chiến lược tối ưu:**
+* Chuyển DynamoDB sang chế độ **On-Demand** khi lưu lượng nhỏ hoặc không ổn định (giảm phần chi phí lớn nhất chiếm 83,6%).
+* Tận dụng `PhishingScanCache` kết hợp **TTL** để tránh chạy lại Lambda và giảm số lần gọi API bên thứ ba.
+* Thiết lập **S3 Lifecycle** (xóa tệp tải lên tạm sau 1–7 ngày), dùng **Lambda ARM64** và cấu hình cảnh báo **AWS Budgets**.
 
-### 7. Đánh giá rủi ro  
-*Ma trận rủi ro*  
-- Mất mạng: Ảnh hưởng trung bình, xác suất trung bình.  
-- Hỏng cảm biến: Ảnh hưởng cao, xác suất thấp.  
-- Vượt ngân sách: Ảnh hưởng trung bình, xác suất thấp.  
+## 5. Kết quả kỳ vọng & Hướng phát triển
 
-*Chiến lược giảm thiểu*  
-- Mạng: Lưu trữ cục bộ trên Raspberry Pi với Docker.  
-- Cảm biến: Kiểm tra định kỳ, dự phòng linh kiện.  
-- Chi phí: Cảnh báo ngân sách AWS, tối ưu dịch vụ.  
-
-*Kế hoạch dự phòng*  
-- Quay lại thu thập thủ công nếu AWS gặp sự cố.  
-- Sử dụng CloudFormation để khôi phục cấu hình liên quan đến chi phí.  
-
-### 8. Kết quả kỳ vọng  
-*Cải tiến kỹ thuật*: Dữ liệu và phân tích thời gian thực thay thế quy trình thủ công. Có thể mở rộng tới 10–15 trạm.  
-*Giá trị dài hạn*: Nền tảng dữ liệu 1 năm cho nghiên cứu AI, có thể tái sử dụng cho các dự án tương lai.
+* **Sản phẩm bàn giao:** Ứng dụng web **Trust Check** hoạt động hoàn chỉnh, backend Python 3.12 mô-đun hóa vượt qua **113 unit test tự động**, kiến trúc AWS có thể tái triển khai và tài liệu kiểm thử chi tiết.
+* **Kho mã nguồn:** [https://github.com/thgdoge/AWS-Phishing-Detection](https://github.com/thgdoge/AWS-Phishing-Detection)
+* **Hướng mở rộng:** Tích hợp mô hình AI/NLP phát hiện lừa đảo ngữ nghĩa, bổ sung sandbox phân tích động cho tệp tin, xây dựng bảng điều khiển quản trị và gửi cảnh báo tự động qua Amazon SNS/SES.

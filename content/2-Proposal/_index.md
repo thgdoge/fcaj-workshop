@@ -1,115 +1,75 @@
 ---
-title: "Proposal"
-date: 2024-01-01
-weight: 2
-chapter: false
-pre: " <b> 2. </b> "
+title : "Proposal"
+date : 2026-11-27
+weight : 2
+chapter : false
+pre : " <b> 2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-In this section, you need to summarize the contents of the workshop that you **plan** to conduct.
+# AWS Phishing Detection Engine (Trust Check)
 
-# IoT Weather Platform for Lab Research
-## A Unified AWS Serverless Solution for Real-Time Weather Monitoring
+## 1. Executive Summary & Problem Statement
 
-### 1. Executive Summary
-The IoT Weather Platform is designed for the ITea Lab team in Ho Chi Minh City to enhance weather data collection and analysis. It supports up to 5 weather stations, with potential scalability to 10-15, utilizing Raspberry Pi edge devices with ESP32 sensors to transmit data via MQTT. The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
+Phishing remains a major cybersecurity threat, exploiting fraudulent websites, deceptive emails, and malicious file attachments to steal sensitive credentials and distribute malware. Existing security tools often rely heavily on reputation databases or static rules without explaining why an item is flagged, making it difficult for everyday users to evaluate emerging threats.
 
-### 2. Problem Statement
-### What’s the Problem?
-Current weather stations require manual data collection, becoming unmanageable with multiple units. There is no centralized system for real-time data or analytics, and third-party platforms are costly and overly complex.
+**Trust Check** is a cloud-based, event-driven serverless phishing detection platform built on Amazon Web Services (AWS). It enables users to submit suspicious **URLs**, **emails**, and **files** via a web interface and receive an explainable **Trust Score (0–100)** accompanied by clear risk classifications and human-readable threat indicators.
 
-### The Solution
-The platform uses AWS IoT Core to ingest MQTT data, AWS Lambda and API Gateway for processing, Amazon S3 for storage (including a data lake), and AWS Glue Crawlers and ETL jobs to extract, transform, and load data from the S3 data lake to another S3 bucket for analysis. AWS Amplify with Next.js provides the web interface, and Amazon Cognito ensures secure access. Similar to Thingsboard and CoreIoT, users can register new devices and manage connections, though this platform operates on a smaller scale and is designed for private use. Key features include real-time dashboards, trend analysis, and low operational costs.
+## 2. Project Objectives
 
-### Benefits and Return on Investment
-The solution establishes a foundational resource for lab members to develop a larger IoT platform, serving as a study resource, and provides a data foundation for AI enthusiasts for model training or analysis. It reduces manual reporting for each station via a centralized platform, simplifying management and maintenance, and improves data reliability. Monthly costs are $0.66 USD per the AWS Pricing Calculator, with a 12-month total of $7.92 USD. All IoT equipment costs are covered by the existing weather station setup, eliminating additional development expenses. The break-even period of 6-12 months is achieved through significant time savings from reduced manual work.
+* **Multi-Format Threat Detection:** Support automated scanning for URLs, email content, and uploaded files through specialized detection modules.
+* **Hybrid Analysis Approach:** Combine heuristic rules, static inspection, metadata/domain analysis, and external threat intelligence (**VirusTotal**, **Google Safe Browsing**, **URLhaus**, **MalwareBazaar**, and **RDAP**).
+* **Explainable Risk Assessment:** Compute a standardized **Trust Score (0–100)** with clear explanations of detected indicators:
 
-### 3. Solution Architecture
-The platform employs a serverless AWS architecture to manage data from 5 Raspberry Pi-based stations, scalable to 15. Data is ingested via AWS IoT Core, stored in an S3 data lake, and processed by AWS Glue Crawlers and ETL jobs to transform and load it into another S3 bucket for analysis. Lambda and API Gateway handle additional processing, while Amplify with Next.js hosts the dashboard, secured by Cognito. The architecture is detailed below:
+| Trust Score | Classification | Interpretation |
+| :--- | :--- | :--- |
+| **80 – 100** | **SAFE** | No significant threat indicators identified by available detection methods. |
+| **50 – 79** | **SUSPICIOUS** | Potential security risks detected; further verification is recommended. |
+| **0 – 49** | **DANGEROUS** | Significant malicious indicators identified; users should avoid interacting with the content. |
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+* **Serverless Cloud Architecture:** Leverage AWS managed services for asynchronous processing, workload isolation, scalability, and minimal server maintenance.
+* **Resource & Cost Efficiency:** Use DynamoDB caching with TTL and workload separation to reduce redundant scans and external API calls.
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+## 3. Proposed System Architecture
 
-### AWS Services Used
-- **AWS IoT Core**: Ingests MQTT data from 5 stations, scalable to 15.
-- **AWS Lambda**: Processes data and triggers Glue jobs (two functions).
-- **Amazon API Gateway**: Facilitates web app communication.
-- **Amazon S3**: Stores raw data in a data lake and processed outputs (two buckets).
-- **AWS Glue**: Crawlers catalog data, and ETL jobs transform and load it.
-- **AWS Amplify**: Hosts the Next.js web interface.
-- **Amazon Cognito**: Secures access for lab users.
+All AWS resources are deployed in the **Asia Pacific (Singapore) Region (`ap-southeast-1`)**.
 
-### Component Design
-- **Edge Devices**: Raspberry Pi collects and filters sensor data, sending it to IoT Core.
-- **Data Ingestion**: AWS IoT Core receives MQTT messages from the edge devices.
-- **Data Storage**: Raw data is stored in an S3 data lake; processed data is stored in another S3 bucket.
-- **Data Processing**: AWS Glue Crawlers catalog the data, and ETL jobs transform it for analysis.
-- **Web Interface**: AWS Amplify hosts a Next.js app for real-time dashboards and analytics.
-- **User Management**: Amazon Cognito manages user access, allowing up to 5 active accounts.
+![High-Level Architecture of AWS Phishing Detection Engine](/images/1-introduce/architecture.png)
 
-### 4. Technical Implementation
-**Implementation Phases**
-This project has two parts—setting up weather edge stations and building the weather platform—each following 4 phases:
-- Build Theory and Draw Architecture: Research Raspberry Pi setup with ESP32 sensors and design the AWS serverless architecture (1 month pre-internship)
-- Calculate Price and Check Practicality: Use AWS Pricing Calculator to estimate costs and adjust if needed (Month 1).
-- Fix Architecture for Cost or Solution Fit: Tweak the design (e.g., optimize Lambda with Next.js) to stay cost-effective and usable (Month 2).
-- Develop, Test, and Deploy: Code the Raspberry Pi setup, AWS services with CDK/SDK, and Next.js app, then test and release to production (Months 2-3).
+### Core AWS Services
 
-**Technical Requirements**
-- Weather Edge Station: Sensors (temperature, humidity, rainfall, wind speed), a microcontroller (ESP32), and a Raspberry Pi as the edge device. Raspberry Pi runs Raspbian, handles Docker for filtering, and sends 1 MB/day per station via MQTT over Wi-Fi.
-- Weather Platform: Practical knowledge of AWS Amplify (hosting Next.js), Lambda (minimal use due to Next.js), AWS Glue (ETL), S3 (two buckets), IoT Core (gateway and rules), and Cognito (5 users). Use AWS CDK/SDK to code interactions (e.g., IoT Core rules to S3). Next.js reduces Lambda workload for the fullstack web app.
+| AWS Service | Component | Responsibility |
+| :--- | :--- | :--- |
+| **Amazon CloudFront & S3** | Frontend Hosting | Delivers the static web interface (`HTML/CSS/JS`) over HTTPS. |
+| **Amazon API Gateway** | HTTP API | Exposes `POST /scan` and `GET /scan/{job_id}` endpoints with CORS and throttling. |
+| **AWS Lambda** | `IngestLambda` | Validates submissions, checks cache, creates `PENDING` jobs, generates S3 Presigned URLs, and enqueues tasks. |
+| **AWS Lambda** | `StatusLambda` | Queries DynamoDB to return live job status or completed scan results. |
+| **Amazon SQS** | `phishing-fast-queue`, `phishing-file-queue`, `phishing-dlq` | Decouples API ingestion from analysis, isolates fast URL/email tasks from heavier file inspection, and captures failed messages via Dead-Letter Queue. |
+| **AWS Lambda** | `FastDetectWorker` & `FileDetectWorker` | Execute URL/email analysis (512 MB / 45s) and static file analysis (1024 MB / 90s), query external threat intelligence, and run the centralized Scoring Engine. |
+| **Amazon DynamoDB** | `PhishingScanJobs` & `PhishingScanCache` | Persists scan jobs/results (`job_id`) and reusable cached results (`target_hash`, 24-hour TTL). |
+| **Amazon S3** | Raw Uploads & Audit Logs Buckets | Stores user-uploaded files via Presigned URLs and JSON audit logs. |
+| **AWS SSM Parameter Store, IAM & CloudWatch** | Security & Monitoring | Securely stores external API keys, enforces least-privilege IAM roles, and records Lambda execution logs. |
 
-### 5. Timeline & Milestones
-**Project Timeline**
-- Pre-Internship (Month 0): 1 month for planning and old station review.
-- Internship (Months 1-3): 3 months.
-    - Month 1: Study AWS and upgrade hardware.
-    - Month 2: Design and adjust architecture.
-    - Month 3: Implement, test, and launch.
-- Post-Launch: Up to 1 year for research.
+## 4. Cost Estimation & Optimization
 
-### 6. Budget Estimation
-You can find the budget estimation on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01).  
-Or you can download the [Budget Estimation File](../attachments/budget_estimation.pdf).
+For a preliminary workload of **10,000 scans/month** (8,000 URL/email scans and 2,000 file scans) in `ap-southeast-1`, the estimated monthly infrastructure cost before Free Tier allowances and promotional credits is **$7.68/month**:
 
-### Infrastructure Costs
-- AWS Services:
-    - AWS Lambda: $0.00/month (1,000 requests, 512 MB storage).
-    - S3 Standard: $0.15/month (6 GB, 2,100 requests, 1 GB scanned).
-    - Data Transfer: $0.02/month (1 GB inbound, 1 GB outbound).
-    - AWS Amplify: $0.35/month (256 MB, 500 ms requests).
-    - Amazon API Gateway: $0.01/month (2,000 requests).
-    - AWS Glue ETL Jobs: $0.02/month (2 DPUs).
-    - AWS Glue Crawlers: $0.07/month (1 crawler).
-    - MQTT (IoT Core): $0.08/month (5 devices, 45,000 messages).
+| AWS Service | Estimated Monthly Cost (USD) |
+| :--- | :--- |
+| Amazon DynamoDB (Provisioned: 2 tables, 5 RCU / 5 WCU each) | $6.42 |
+| Amazon CloudWatch (1 GB log ingestion) | $0.73 |
+| AWS Lambda (60,000 invocations, ARM64) | $0.35 |
+| Amazon S3 (2 GB average storage) | $0.11 |
+| Amazon API Gateway (50,000 HTTP API requests) | $0.05 |
+| Amazon SQS (50,000 requests) | $0.02 |
+| **Total Estimated Cost** | **$7.68** |
 
-Total: $0.7/month, $8.40/12 months
+**Optimization Strategies:**
+* Switch DynamoDB from Provisioned to **On-Demand** capacity for low or unpredictable workloads (reducing the largest 83.6% cost share).
+* Reuse results via `PhishingScanCache` with **TTL** to cut redundant Lambda executions and external API calls.
+* Apply **S3 Lifecycle policies** (1–7 day expiration for temporary uploads), **ARM64 Lambda**, and **AWS Budgets** alerts.
 
-- Hardware: $265 one-time (Raspberry Pi 5 and sensors).
+## 5. Expected Outcomes & Future Scope
 
-### 7. Risk Assessment
-#### Risk Matrix
-- Network Outages: Medium impact, medium probability.
-- Sensor Failures: High impact, low probability.
-- Cost Overruns: Medium impact, low probability.
-
-#### Mitigation Strategies
-- Network: Local storage on Raspberry Pi with Docker.
-- Sensors: Regular checks and spares.
-- Cost: AWS budget alerts and optimization.
-
-#### Contingency Plans
-- Revert to manual methods if AWS fails.
-- Use CloudFormation for cost-related rollbacks.
-
-### 8. Expected Outcomes
-#### Technical Improvements: 
-Real-time data and analytics replace manual processes.  
-Scalable to 10-15 stations.
-#### Long-term Value
-1-year data foundation for AI research.  
-Reusable for future projects.
+* **Deliverables:** Working web platform (**Trust Check**), modular Python 3.12 backend verified by **113 automated unit tests**, reproducible AWS deployment architecture, and end-to-end testing documentation.
+* **Source Code Repository:** [https://github.com/thgdoge/AWS-Phishing-Detection](https://github.com/thgdoge/AWS-Phishing-Detection)
+* **Future Enhancements:** Integrating AI/NLP phishing classifiers, isolated dynamic sandbox analysis for files, an administrative monitoring dashboard, and automated alerts via Amazon SNS/SES.
