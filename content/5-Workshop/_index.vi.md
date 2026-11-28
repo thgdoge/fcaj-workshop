@@ -12,7 +12,7 @@ pre : " <b> 5. </b> "
 
 Trong bài thực hành (workshop) này, bạn sẽ xây dựng và triển khai **Trust Check** – nền tảng phát hiện lừa đảo theo kiến trúc serverless hướng sự kiện trên Amazon Web Services (AWS). Hệ thống phân tích các **đường dẫn (URL)**, **email** và **tệp tin tải lên** đáng ngờ bằng cách kết hợp luật heuristic, phân tích tĩnh và các nguồn dữ liệu mối đe dọa bên ngoài (**VirusTotal**, **Google Safe Browsing**, **URLhaus**, **MalwareBazaar** và **RDAP**) để tính toán **Điểm tin cậy (Trust Score từ 0–100)** kèm giải thích chi tiết.
 
-![Kiến trúc tổng quan hệ thống AWS Phishing Detection Engine](/images/1-introduce/architecture.png)
+![Kiến trúc tổng quan hệ thống AWS Phishing Detection Engine](/images/architecture.png)
 
 #### Nội dung chính
 
