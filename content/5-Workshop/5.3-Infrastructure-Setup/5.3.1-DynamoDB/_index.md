@@ -31,4 +31,3 @@ This table stores each job identifier, processing state (`PENDING`, `COMPLETED`,
 
 > **Note:** DynamoDB TTL deletion runs asynchronously in the background and does not delete expired items instantaneously. The backend code independently checks the `expires_at` timestamp before reusing any cached record (24-hour cache window).
 
-*(Optional: Capture a screenshot of both active DynamoDB tables in the AWS Console and save it as `static/images/3-deployment/dynamodb-tables.png`.)*

@@ -118,6 +118,8 @@ Tham gia buổi **AWS Cloud & AI Day Hanoi – Watch Party: Ho Chi Minh City** (
 
 ### Một số hình ảnh khi tham gia sự kiện
 
-*Thêm các hình ảnh của bạn tại đây*
+![](/images/photo.JPEG)
+
+![](/images/photo2.jpg)
 
 > Nhìn chung, sự kiện không chỉ củng cố kiến thức chuyên môn về kiến trúc serverless và hướng sự kiện mà còn giúp mình hoàn thiện tư duy thiết kế miền nghiệp vụ, lộ trình hiện đại hóa hệ thống và kỹ năng phối hợp đa vai trò trong dự án.

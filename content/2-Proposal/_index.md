@@ -33,8 +33,9 @@ Phishing remains a major cybersecurity threat, exploiting fraudulent websites, d
 
 All AWS resources are deployed in the **Asia Pacific (Singapore) Region (`ap-southeast-1`)**.
 
-![High-Level Architecture of AWS Phishing Detection Engine](/images/1-introduce/architecture.png)
+![High-Level Architecture of AWS Phishing Detection Engine](/images/architecture.png)
 
+**Figure 2.1. High-Level Architecture of the AWS Phishing Detection Engine.**
 ### Core AWS Services
 
 | AWS Service | Component | Responsibility |

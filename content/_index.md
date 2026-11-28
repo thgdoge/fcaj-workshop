@@ -23,7 +23,7 @@ chapter: false
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** FA26
+&emsp; **Class:** FCAJ - FPT - Season 4
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 

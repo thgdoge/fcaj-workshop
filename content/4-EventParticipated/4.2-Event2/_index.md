@@ -117,7 +117,8 @@ Participating in the **AWS Cloud & AI Day Hanoi – Watch Party: Ho Chi Minh Cit
 - Integrating AI tools like **Amazon Q Developer** into daily engineering workflows delivers measurable gains in developer productivity.
 
 ### Some Event Photos
+![](/images/photo.JPEG)
 
-*Add your event photos here*
+![](/images/photo2.jpg)
 
 > Overall, the event not only strengthened my technical foundation in serverless and event-driven design, but also reshaped how I think about domain modeling, incremental modernization, and cross-functional collaboration.

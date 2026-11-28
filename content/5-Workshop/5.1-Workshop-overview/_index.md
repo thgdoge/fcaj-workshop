@@ -10,7 +10,8 @@ pre : " <b> 5.1. </b> "
 
 The **AWS Phishing Detection Engine (Trust Check)** adopts an event-driven serverless architecture deployed in the **Asia Pacific (Singapore) Region (`ap-southeast-1`)**. It separates request handling, asynchronous threat analysis, risk scoring, and persistent storage into independent AWS managed services.
 
-![High-Level Architecture](/images/1-introduce/architecture.png)
+![High-Level Architecture](/images/architecture.png)
+**Figure 5.1. High-Level Architecture**
 
 | AWS Service | Component | Primary Responsibility |
 | :--- | :--- | :--- |
@@ -33,7 +34,8 @@ The **AWS Phishing Detection Engine (Trust Check)** adopts an event-driven serve
 
 Separating lightweight URL/email scans from heavier file inspections prevents slow tasks from blocking API responses or delaying fast scans.
 
-![Asynchronous Threat Detection and Result Retrieval Workflow](/images/1-introduce/workflow.png)
+![Asynchronous Threat Detection and Result Retrieval Workflow](/images/workflow.png)
+**Figure 5.2. Asynchronous Threat Detection and Result Retrieval Workflow**
 
 1. **Request Submission:** Users submit a URL, email, or file through the web frontend to `POST /scan` on Amazon API Gateway. For files, the browser uploads directly to Amazon S3 via a temporary Presigned URL (`HTTP PUT`).
 2. **Validation & Cache Check:** `IngestLambda` validates the input, computes a SHA-256 target hash, and checks `PhishingScanCache`. If a valid cached entry exists, it is reused; otherwise, a `PENDING` job is created in `PhishingScanJobs`.

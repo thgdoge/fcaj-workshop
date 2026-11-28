@@ -31,4 +31,3 @@ Bảng này lưu mã tác vụ, trạng thái xử lý (`PENDING`, `COMPLETED`, 
 
 > **Lưu ý:** Cơ chế xóa TTL của DynamoDB chạy bất đồng bộ nên bản ghi hết hạn không bị xóa ngay lập tức. Mã nguồn backend vẫn tự kiểm tra giá trị `expires_at` trước khi tái sử dụng dữ liệu cache (thời hạn 24 giờ).
 
-*(Tùy chọn: Chụp ảnh 2 bảng DynamoDB đã tạo thành công và lưu tại `static/images/3-deployment/dynamodb-tables.png`.)*

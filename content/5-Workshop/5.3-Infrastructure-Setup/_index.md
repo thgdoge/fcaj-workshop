@@ -8,8 +8,6 @@ pre : " <b> 5.3. </b> "
 
 In this section, you will provision the foundational AWS resources in the **Asia Pacific (Singapore) Region (`ap-southeast-1`)** required before deploying the backend Lambda functions and web frontend.
 
-![AWS Infrastructure Resources Configured for the Phishing Detection Engine](/images/3-deployment/infra-overview.png)
-
 #### Infrastructure Components Summary
 
 | AWS Service | Component / Resource | Primary Role |

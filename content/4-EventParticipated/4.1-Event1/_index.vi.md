@@ -60,4 +60,7 @@ Buổi lễ khởi động tại Bitexco mang lại nhiều cảm xúc hứng kh
 
 ![CMC](/images/CMC.jpg)
 
+![CMC](/images/cmc2.jpg)
+
+
 > Nhìn chung, sự kiện khởi động không chỉ bổ sung kiến thức chuyên môn mà còn giúp mình đổi mới tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả giữa các nhóm phát triển.

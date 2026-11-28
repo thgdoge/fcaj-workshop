@@ -33,7 +33,9 @@ Tấn công lừa đảo (Phishing) tiếp tục là mối đe dọa an ninh m�
 
 Toàn bộ tài nguyên AWS được triển khai tại vùng **Asia Pacific (Singapore) – `ap-southeast-1`**.
 
-![Kiến trúc tổng quan hệ thống AWS Phishing Detection Engine](/images/1-introduce/architecture.png)
+![Kiến trúc tổng quan hệ thống AWS Phishing Detection Engine](/images/architecture.png)
+
+**Hình 2.1. Kiến trúc tổng quan của AWS Phishing Detection Engine.**
 
 ### Các dịch vụ AWS cốt lõi
 

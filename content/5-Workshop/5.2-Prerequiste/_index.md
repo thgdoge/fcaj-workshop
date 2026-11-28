@@ -23,17 +23,52 @@ Before deploying the AWS infrastructure, prepare the following development tools
 
 #### 2. Source Code Organization
 
-The repository separates the client-side web interface (`frontend/`) from the serverless Python processing modules (`backend/`).
+The `AWS-Phishing-Detection/` repository is structured into three main layers: the client-side web interface (`frontend/`), the serverless Python processing engine (`backend/`), and root-level documentation and backups.
 
-![Source Code Organization of AWS Phishing Detection Engine](/images/2-prerequiste/repo-structure.png)
+![Source Code Organization of AWS Phishing Detection Engine](/images/repo-structure.png)
 
-* **`frontend/`**: Single-page interface (`index.html`), styling (`css/style.css`), and modular JavaScript (`js/config.js`, `api.js`, `main.js`, `ui.js`).
-* **`backend/`**:
-  * **Lambda Handlers:** `ingest_lambda.py`, `status_lambda.py`, `fast_detect_worker.py`, `file_detect_worker.py`.
-  * **`common/`:** Shared modules (`pipeline.py`, `scoring.py`, `reputation.py`, `net.py` with SSRF protection, `store.py`, `api_keys.py`, `textnorm.py`).
-  * **`detectors/`:** Specialized detection logic (`link.py`, `email_msg.py`, `file.py`, `domains.py`, `base.py`).
-  * **`tests/` & `samples/`:** Automated `unittest` suite and offline sample email inputs (`email_binh_thuong.txt`, `email_lua_dao.txt`).
-  * **Utilities:** `scan_local.py` (offline CLI scanner) and `build_zip.py` (deployment packaging script).
+- **Frontend (`frontend/`)** — Static web interface built with HTML, CSS, and JavaScript:
+  - `index.html`: Single-page interface for submitting URLs, emails, and files for scanning.
+  - `css/style.css`: Page layout and visual styling resources.
+  - `js/`: Modular client-side application logic:
+    - `config.js`: API endpoint configuration (`API_BASE`).
+    - `api.js`: Handles requests to API Gateway (submitting scans, polling job status, and uploading files).
+    - `main.js`: Manages overall application flow and user event handling.
+    - `ui.js`: Renders the Trust Score, risk classification, and detection indicators.
+  - `README.md`: Frontend setup and usage notes.
+
+- **Backend – AWS Lambda (`backend/`)** — Serverless Python backend running on AWS Lambda:
+  - **Lambda Handlers:**
+    - `ingest_lambda.py` (`IngestLambda`): Validates incoming requests, checks cache, creates jobs, and enqueues tasks.
+    - `status_lambda.py` (`StatusLambda`): Returns current job status and completed scan results.
+    - `fast_detect_worker.py` (`FastDetectWorker`): Performs URL and email phishing detection.
+    - `file_detect_worker.py` (`FileDetectWorker`): Performs static file analysis.
+  - **`common/`** — Shared modules used across Lambda handlers:
+    - `pipeline.py`: Worker processing flow (analyze, score, store).
+    - `scoring.py`: Scoring Engine computing the Trust Score (0–100) and classification.
+    - `reputation.py`: External threat intelligence lookups.
+    - `net.py`: Restricted HTTP client with built-in SSRF protection.
+    - `store.py`: DynamoDB data access layer.
+    - `api_keys.py`: Retrieval of external API keys.
+    - `textnorm.py`: Text normalization utilities.
+  - **`detectors/`** — Specialized detection logic:
+    - `link.py`: URL analysis.
+    - `email_msg.py`: Email parsing and content analysis.
+    - `file.py`: Static file inspection (signatures, entropy, rule matching).
+    - `domains.py`: Domain verification (trusted domains and brand impersonation checks).
+    - `base.py`: Shared analysis result data structure.
+  - **`tests/` & `samples/`:**
+    - `tests/` (`test_*.py`, `helpers.py`): Automated Python `unittest` suite covering link, email, file, scoring, pipeline, and API keys.
+    - `samples/` (`email_*.txt`): Two sample email files for offline testing.
+  - **Utilities & Notes:**
+    - `scan_local.py`: Offline command-line scanner.
+    - `build_zip.py`: Packages the workers into `dist/detect-workers.zip` for Lambda deployment.
+    - `README.md`: Backend notes.
+
+- **Documentation and Backup (Repository Root):**
+  - `README.md`: Project overview.
+  - `HUONG_DAN_SU_DUNG.md`: Step-by-step deployment and usage guide.
+  - `BackUp/`: Backup copies of earlier Lambda handler and `index.html` versions.
 
 ---
 

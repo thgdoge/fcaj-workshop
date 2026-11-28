@@ -60,4 +60,6 @@ Attending the kick-off ceremony at Bitexco Financial Tower was both energizing a
 
 ![CMC](/images/CMC.jpg)
 
+![CMC](/images/cmc2.jpg)
+
 > Overall, the kick-off event delivered far more than technical insights—it reshaped how I approach product design, cloud system modernization, and cross-team collaboration.

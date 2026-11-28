@@ -10,7 +10,9 @@ pre : " <b> 5.1. </b> "
 
 **Hệ thống Phát hiện Lừa đảo trên AWS (Trust Check)** sử dụng kiến trúc serverless hướng sự kiện triển khai tại vùng **Asia Pacific (Singapore) – `ap-southeast-1`**. Kiến trúc tách biệt rõ ràng giữa khâu tiếp nhận yêu cầu, phân tích mối đe dọa bất đồng bộ, chấm điểm rủi ro và lưu trữ dữ liệu trên các dịch vụ quản lý của AWS.
 
-![Kiến trúc tổng quan hệ thống](/images/1-introduce/architecture.png)
+![Kiến trúc tổng quan hệ thống](/images/architecture.png)
+**Hình 5.1. Kiến trúc tổng quan hệ thống**
+
 
 | Dịch vụ AWS | Thành phần | Vai trò chính |
 | :--- | :--- | :--- |
@@ -33,7 +35,8 @@ pre : " <b> 5.1. </b> "
 
 Việc tách riêng hàng đợi xử lý nhanh (URL/Email) và hàng đợi phân tích tệp giúp tác vụ nặng không làm tắc nghẽn phản hồi API hay kéo chậm các yêu cầu nhẹ.
 
-![Luồng phát hiện mối đe dọa và trả kết quả bất đồng bộ](/images/1-introduce/workflow.png)
+![Luồng phát hiện mối đe dọa và trả kết quả bất đồng bộ](/images/workflow.png)
+**Hình 5.2. Luồng phát hiện mối đe dọa và trả kết quả bất đồng bộ**
 
 1. **Gửi yêu cầu:** Người dùng nhập URL, email hoặc chọn tệp trên giao diện web để gửi tới `POST /scan` qua Amazon API Gateway. Với tệp tin, trình duyệt tải trực tiếp lên Amazon S3 bằng Presigned URL (`HTTP PUT`).
 2. **Xác thực & Kiểm tra bộ nhớ đệm:** `IngestLambda` kiểm tra đầu vào, tạo mã băm SHA-256 và tra cứu `PhishingScanCache`. Nếu có kết quả hợp lệ trong cache, hệ thống tái sử dụng ngay; ngược lại sẽ tạo job mới ở trạng thái `PENDING` trong `PhishingScanJobs`.

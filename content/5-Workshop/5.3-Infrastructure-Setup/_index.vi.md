@@ -8,8 +8,6 @@ pre : " <b> 5.3. </b> "
 
 Trong phần này, bạn sẽ khởi tạo các tài nguyên hạ tầng cốt lõi trên AWS tại vùng **Asia Pacific (Singapore) – `ap-southeast-1`** trước khi triển khai các hàm Lambda và giao diện web.
 
-![Các tài nguyên hạ tầng AWS của hệ thống Phishing Detection Engine](/images/3-deployment/infra-overview.png)
-
 #### Tóm tắt các thành phần hạ tầng
 
 | Dịch vụ AWS | Thành phần / Tài nguyên | Vai trò chính |
