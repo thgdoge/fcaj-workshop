@@ -1,42 +1,34 @@
 ---
-title: "Worklog Tuần 4"
+title: "Tuần 4: Lưu trữ Đối tượng, Bảo mật và Tự động hóa Vòng đời Dữ liệu với Amazon S3"
 date: 2026-10-05
 weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Mục tiêu tuần 4:
+### Mục tiêu Tuần 4:
 
-- Nắm vững kiến trúc tổng thể và chức năng lưu trữ đối tượng của Amazon Simple Storage Service (S3).
-- Hiểu rõ các khái niệm nền tảng gồm Bucket, Object, Object Key, Prefix và Region.
-- Thành thạo quy trình khởi tạo, quản trị và kiểm soát quyền truy cập vào S3 Bucket.
-- Tìm hiểu các cơ chế bảo mật và bảo vệ dữ liệu như Bucket Policy, Block Public Access và Versioning.
-- Nghiên cứu tính năng S3 Lifecycle Management nhằm tối ưu chi phí và quản lý vòng đời dữ liệu tự động.
-- Thực hành tạo, bảo mật và cấu hình hoàn chỉnh S3 Bucket trên AWS.
+- **Kiến trúc cốt lõi:** Nắm vững cách Amazon S3 cung cấp dịch vụ lưu trữ đối tượng linh hoạt thông qua Buckets, Objects, Keys, Prefixes và Regions.
+- **Quản trị thực hành:** Thành thạo việc khởi tạo, sắp xếp và vận hành S3 Buckets cùng các tệp dữ liệu lưu trữ.
+- **Bảo mật truy cập:** Thiết lập JSON Bucket Policies và tính năng Block Public Access nhằm ngăn chặn rò rỉ dữ liệu ngoài ý muốn.
+- **Bảo vệ dữ liệu & Tối ưu chi phí:** Ứng dụng S3 Versioning để khôi phục dữ liệu nhanh chóng và Lifecycle Management để tự động hóa việc chuyển tầng lưu trữ và xóa dữ liệu cũ.
 
-### Các công việc cần triển khai trong tuần này:
+### Kế hoạch công việc trong tuần:
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Trọng tâm & Hoạt động | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu tổng quan về Amazon S3 và vai trò lưu trữ đối tượng trên đám mây.<br>- Nắm vững các thành phần cốt lõi gồm Bucket, Object, Key và Region.<br>- Phân biệt đặc điểm của Amazon S3 với các dịch vụ lưu trữ khác trên AWS. | 05/10/2026 | 05/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/) |
-| 2 | - Nghiên cứu quy trình khởi tạo và quản lý S3 Bucket.<br>- Khảo sát các thông số cấu hình cơ bản khi tạo mới một Bucket.<br>- Thực hành tải lên, tải xuống và xóa Object trên giao diện quản lý.<br>- Tìm hiểu cách tổ chức dữ liệu khoa học bằng Object Key và Prefix. | 05/10/2026 | 05/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/) |
-| 2 | - Khảo sát các cơ chế kiểm soát quyền truy cập trên Amazon S3.<br>- Phân tích cú pháp JSON và cấu trúc của S3 Bucket Policy.<br>- Tìm hiểu chức năng Block Public Access cùng các thiết lập bảo vệ đi kèm.<br>- Đánh giá rủi ro an toàn thông tin khi cấu hình quyền công khai thiếu chặt chẽ. | 05/10/2026 | 05/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/) |
-| 2 | - Tìm hiểu tính năng S3 Versioning trong việc lưu giữ nhiều phiên bản của Object.<br>- Nghiên cứu cách khôi phục dữ liệu khi bị ghi đè hoặc xóa nhầm.<br>- Hiểu rõ cơ chế hoạt động của Delete Markers khi xóa đối tượng đã bật Versioning.<br>- Thực hành kích hoạt và kiểm thử Versioning cho S3 Bucket. | 05/10/2026 | 05/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/) |
-| 2 | - Nghiên cứu S3 Lifecycle Management và cách thiết lập quy tắc vòng đời dữ liệu.<br>- Tìm hiểu cơ chế tự động chuyển đổi Object giữa các lớp lưu trữ (Storage Classes).<br>- Nắm vững chính sách tự động xóa dữ liệu hết hạn theo mốc thời gian định trước.<br>- Thực hành cấu hình Lifecycle Rules và rà soát lại toàn bộ thiết lập của Bucket. | 05/10/2026 | 05/10/2026 | [Amazon S3 Workshop](https://000057.awsfcaj.com/) |
+| Thứ 2 | **Nền tảng Amazon S3:**<br>- Tìm hiểu mô hình lưu trữ đối tượng và các thành phần cốt lõi (Buckets, Objects, Keys, Regions).<br>- So sánh S3 với các dịch vụ lưu trữ khối và tệp khác trên AWS (EBS, EFS). | 05/10/2026 | 05/10/2026 | https://000057.awsfcaj.com/ |
+| Thứ 3 | **Vận hành Bucket:**<br>- Xem xét các thông số cấu hình quan trọng khi khởi tạo Bucket mới.<br>- Thực hành tải lên, tải xuống và xóa các Objects.<br>- Tổ chức dữ liệu một cách logic bằng Object Keys và Prefixes. | 06/10/2026 | 06/10/2026 | https://000057.awsfcaj.com/ |
+| Thứ 4 | **Kiểm soát Truy cập & Bảo mật:**<br>- Phân tích cú pháp JSON của Bucket Policy và ranh giới phân quyền.<br>- Tìm hiểu cơ chế S3 Block Public Access ở cả cấp độ bucket lẫn tài khoản.<br>- Đánh giá rủi ro bảo mật từ các cấu hình bucket công khai quá rộng. | 07/10/2026 | 07/10/2026 | https://000057.awsfcaj.com/ |
+| Thứ 5 | **Khôi phục Dữ liệu với Versioning:**<br>- Bật S3 Versioning để lưu giữ nhiều phiên bản lịch sử của một Object.<br>- Thực hành khôi phục các tệp bị ghi đè hoặc xóa nhầm.<br>- Tìm hiểu cơ chế hoạt động của Delete Markers đối với thao tác xóa mềm. | 08/10/2026 | 08/10/2026 | https://000057.awsfcaj.com/ |
+| Thứ 6 | **Tự động hóa Vòng đời (Lifecycle):**<br>- Nghiên cứu các quy tắc S3 Lifecycle Management để chuyển đổi dữ liệu qua các lớp lưu trữ khác nhau.<br>- Cấu hình chính sách hết hạn để tự động dọn dẹp dữ liệu cũ.<br>- Kiểm tra lại toàn bộ cấu hình Bucket và xác thực các Lifecycle Rules đang hoạt động. | 09/10/2026 | 09/10/2026 | https://000057.awsfcaj.com/ |
 
-### Kết quả đạt được tuần 4:
+### Kết quả & Bài học trọng tâm:
 
-Trong tuần thực tập thứ tư, mình tập trung nghiên cứu **Amazon Simple Storage Service (S3)** — dịch vụ lưu trữ đối tượng (Object Storage) chủ lực của AWS. Nội dung học tập và thực hành giúp mình hiểu rõ cách S3 lưu trữ, phân cấp và truy xuất dữ liệu phi cấu trúc một cách bền vững trên hạ tầng đám mây.
+- **Tư duy Lưu trữ Đối tượng:** Nắm rõ cách Bucket đóng vai trò là vùng chứa cấp cao nhất trong khi từng Object được định danh duy nhất qua Key và Prefix để mô phỏng cấu trúc thư mục — đồng thời hiểu tác động của việc chọn Region đến độ trễ và tuân thủ dữ liệu.
+- **Thực hành Quản trị Bucket:** Thành thạo quy trình khởi tạo S3 Bucket, thực hiện các thao tác cơ bản với Object và sắp xếp các tập dữ liệu phi cấu trúc một cách khoa học.
+- **Bảo mật tầng Lưu trữ:** Hiểu cách áp dụng phòng thủ chiều sâu bằng JSON Bucket Policies và Block Public Access, giảm thiểu tối đa nguy cơ lộ lọt dữ liệu công khai ngoài ý muốn.
+- **Khả năng Phục hồi qua Versioning:** Nắm được cách S3 Versioning bảo toàn các trạng thái tệp trước đó và cách Delete Markers hỗ trợ khôi phục nhanh chóng khi xảy ra sự cố ghi đè hay xóa nhầm.
+- **Tối ưu Chi phí Tự động:** Biết cách thiết lập S3 Lifecycle Rules để tự động chuyển dữ liệu ít truy cập sang các lớp lưu trữ chi phí thấp hơn và xóa tệp tạm đúng hạn, giúp kiểm soát chi phí đám mây dài hạn hiệu quả.
 
-Trước tiên, mình làm rõ bốn khái niệm nền tảng của S3 gồm **Bucket, Object, Key và Region**. Việc nắm vững nguyên lý Bucket đóng vai trò không gian chứa cấp cao nhất, còn mỗi Object là một đơn vị dữ liệu được định danh duy nhất qua Object Key — kết hợp với cách lựa chọn Region phù hợp — giúp mình hình dung rõ cách tổ chức lưu trữ tối ưu về độ trễ và quản trị dữ liệu.
-
-Tiếp nối phần lý thuyết, mình trực tiếp thực hành khởi tạo S3 Bucket và thao tác tải lên, tải xuống cũng như xóa bỏ Object. Đồng thời, mình tìm hiểu cách tận dụng **Object Key và Prefix** để mô phỏng cấu trúc thư mục logic, giúp việc phân loại và tìm kiếm dữ liệu trở nên gọn gàng, thuận tiện hơn.
-
-Kiểm soát quyền truy cập là một nội dung trọng tâm khác trong tuần. Thông qua việc phân tích **Bucket Policy** dưới định dạng JSON cùng tính năng **Block Public Access**, mình nhận thức sâu sắc tầm quan trọng của việc thiết lập rào chắn phân quyền chặt chẽ nhằm ngăn ngừa nguy cơ rò rỉ hoặc công khai dữ liệu ngoài ý muốn.
-
-Bên cạnh bảo mật truy cập, mình nghiên cứu cơ chế bảo vệ tính toàn vẹn dữ liệu với **S3 Versioning**. Tính năng này cho phép lưu lại toàn bộ lịch sử thay đổi của Object, kết hợp cùng cơ chế đánh dấu **Delete Markers** giúp khôi phục nhanh chóng các tệp tin bị sửa đổi hoặc xóa nhầm trong quá trình vận hành.
-
-Cuối cùng, mình tìm hiểu **S3 Lifecycle Management** để tự động hóa vòng đời lưu trữ và tối ưu ngân sách. Việc thiết lập các **Lifecycle Rules** nhằm chuyển dịch tự động các Object ít truy cập sang những lớp lưu trữ tiết kiệm hơn hoặc xóa bỏ tệp tạm sau thời hạn quy định giúp kiểm soát chi phí lưu trữ dài hạn hiệu quả.
-
-Khép lại tuần thứ tư, mình đã nắm vững kiến thức cốt lõi về Amazon S3 từ khâu tổ chức dữ liệu, phân quyền truy cập, quản lý phiên bản đến tự động hóa vòng đời lưu trữ — tạo hành trang cần thiết để tiếp cận các dịch vụ cơ sở dữ liệu và lưu trữ chuyên sâu hơn ở những tuần tiếp theo.
+Nhìn chung, Tuần 4 đã giúp tôi xây dựng nền tảng thực tế vững chắc về Amazon S3 — từ tổ chức dữ liệu, bảo mật, phục hồi đến tự động hóa chi phí — làm tiền đề cho việc thiết kế các kiến trúc ứng dụng gắn với lưu trữ đám mây ở những tuần tiếp theo.

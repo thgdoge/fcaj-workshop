@@ -1,49 +1,46 @@
 +++
-title = "Week 10 Worklog"
-date = 2026-11-16
-weight = 10
-chapter = false
+title = "Week 10: Building Event-Driven Serverless Applications on AWS"
+date: 2026-11-16
+weight: 10
+chapter: false
 pre = "<b> 1.10. </b>"
 +++
 
-# Week 10: Exploring Serverless Architecture on AWS
+# Week 10: Building Event-Driven Serverless Applications on AWS
 
 ## 1. Work Objectives
 
-- Grasp the core principles and defining characteristics of Serverless Computing.
-- Understand how AWS Lambda executes event-driven code without requiring manual server administration.
-- Learn the end-to-end workflow for creating, configuring, and managing Lambda Functions.
-- Examine Amazon API Gateway and its role in building, exposing, and managing HTTP APIs.
-- Learn how to integrate API Gateway with AWS Lambda to handle incoming client requests.
-- Explore Lambda event triggers, execution permissions, and runtime monitoring capabilities.
-- Analyze a full Serverless application pattern combining AWS Lambda, Amazon S3, and Amazon DynamoDB.
+- **Serverless Foundations:** Grasp the core principles of Serverless Computing and how event-driven execution eliminates manual server administration.
+- **AWS Lambda Configuration:** Master the end-to-end lifecycle of provisioning, configuring, and securing Lambda Functions.
+- **API Exposure with API Gateway:** Understand how Amazon API Gateway exposes managed HTTP endpoints and routes client requests to backend Lambda handlers.
+- **Full-Stack Serverless Architecture:** Analyze event triggers, CloudWatch observability, and end-to-end application patterns combining Lambda, Amazon S3, and Amazon DynamoDB.
 
 ## 2. Tasks Performed
 
 | No. | Task Description | Start Date | Completion Date |
 |---|---|---|---|
-| 1 | Study the fundamentals of Serverless Computing, its execution model, and its advantages in modern cloud application development. | 16/11/2026 | 16/11/2026 |
-| 2 | Examine AWS Lambda, covering Function creation, Runtime selection, Handler entry points, and core configuration parameters. | 16/11/2026 | 16/11/2026 |
-| 3 | Study the Lambda execution lifecycle, IAM Execution Roles, Timeout thresholds, memory allocation, and concurrency/resource limits. | 16/11/2026 | 16/11/2026 |
-| 4 | Explore Amazon API Gateway, core API routing structures, and endpoint setup for accepting external requests. | 16/11/2026 | 16/11/2026 |
-| 5 | Learn how to connect API Gateway with AWS Lambda to process incoming HTTP requests and return structured responses. | 16/11/2026 | 16/11/2026 |
-| 6 | Examine Lambda event triggers, focusing on synchronous invocations via API Gateway and asynchronous events from Amazon S3. | 16/11/2026 | 16/11/2026 |
-| 7 | Analyze an end-to-end Serverless architecture integrating Lambda, S3, and DynamoDB, alongside observability via Amazon CloudWatch. | 16/11/2026 | 16/11/2026 |
+| 1 | Explore the core concepts of Serverless Computing, its event-driven execution model, and its operational advantages in modern cloud architectures. | 16/11/2026 | 16/11/2026 |
+| 2 | Study AWS Lambda fundamentals, covering Function creation, Runtime selection, Handler entry points, and core configuration options. | 17/11/2026 | 17/11/2026 |
+| 3 | Analyze the Lambda execution environment, IAM Execution Roles, Timeout limits, memory allocation, and concurrency constraints. | 17/11/2026 | 17/11/2026 |
+| 4 | Examine Amazon API Gateway, API routing structures, and endpoint configuration for handling external client requests. | 18/11/2026 | 18/11/2026 |
+| 5 | Learn how to integrate API Gateway with AWS Lambda to process incoming HTTP requests and return structured JSON responses. | 19/11/2026 | 19/11/2026 |
+| 6 | Study Lambda event sources, comparing synchronous invocations via API Gateway against asynchronous object-event triggers from Amazon S3. | 19/11/2026 | 19/11/2026 |
+| 7 | Map out a complete Serverless architecture combining Lambda, S3, and DynamoDB, alongside runtime monitoring via Amazon CloudWatch. | 20/11/2026 | 20/11/2026 |
 
 ## 3. Achievements
 
-- Built a clear understanding of the Serverless Computing paradigm, where the cloud provider abstracts and manages the underlying server infrastructure.
-- Clarified the role of **AWS Lambda** in running event-driven business logic without provisioning or maintaining virtual machines.
-- Mastered the core building blocks of a Lambda Function, including Runtime, Handler, Execution Role, Timeout, and Memory settings.
-- Understood how **Amazon API Gateway** acts as a managed front door enabling clients and frontend applications to interact with backend services via APIs.
-- Learned how API Gateway integrates seamlessly with Lambda to route HTTP requests and deliver responses back to callers.
-- Recognized how Lambda Functions can be invoked across diverse event sources, such as API Gateway endpoints and Amazon S3 object events.
-- Gained a cohesive architectural overview of Serverless applications built by combining Lambda, S3, and DynamoDB.
-- Understood how **Amazon CloudWatch** captures Lambda execution Logs and Metrics to streamline monitoring and error diagnosis.
+- **Serverless Paradigm Clarity:** Built a clear understanding of how Serverless Computing abstracts underlying server provisioning, OS patching, and capacity scaling to the cloud provider.
+- **Event-Driven Compute with Lambda:** Clarified the role of **AWS Lambda** in executing stateless business logic on demand without managing virtual machines.
+- **Function Configuration Mastery:** Gained practical command over essential Lambda settings, including Runtime, Handler, Execution Role, Timeout, and Memory allocation.
+- **Managed API Front Door:** Understood how **Amazon API Gateway** acts as a scalable entry point enabling frontend clients to interact cleanly with backend services.
+- **Seamless API-to-Lambda Integration:** Learned how API Gateway routes incoming HTTP requests to Lambda Functions and forwards structured responses back to callers.
+- **Multi-Source Event Triggers:** Recognized how Lambda reacts to diverse event patterns, including synchronous API Gateway calls and asynchronous Amazon S3 bucket notifications.
+- **End-to-End Serverless Blueprint:** Gained a cohesive architectural view of building full-stack Serverless applications by combining Lambda, S3, and DynamoDB.
+- **Runtime Observability:** Understood how **Amazon CloudWatch** automatically captures Lambda execution Logs and Metrics to streamline performance tracking and debugging.
 
 ## 4. References
 
-- [AWS Cloud Journey – Serverless with Lambda, S3, and DynamoDB](https://000078.awsfcaj.com/)
-- [AWS Cloud Journey – Frontend and API Gateway](https://000079.awsfcaj.com/)
-- [AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
-- [Amazon API Gateway Documentation](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
+- https://000078.awsfcaj.com/
+- https://000079.awsfcaj.com/
+- https://docs.aws.amazon.com/lambda/latest/dg/welcome.html
+- https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html

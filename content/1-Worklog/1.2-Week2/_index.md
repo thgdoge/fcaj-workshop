@@ -1,5 +1,5 @@
 ---
-title: "Week 2 Worklog"
+title: "Week 2: Deep Dive into AWS IAM and Access Control"
 date: 2026-09-21
 weight: 2
 chapter: false
@@ -8,34 +8,34 @@ pre: " <b> 1.2. </b> "
 
 ### Week 2 Objectives:
 
-- Grasp the core purpose and security architecture of AWS Identity and Access Management (IAM).
-- Configure and administer IAM Users, Groups, Roles, and Policies effectively.
-- Understand and apply the Principle of Least Privilege across cloud resources.
-- Strengthen AWS account protection using Multi-Factor Authentication (MFA) and proper Access Key hygiene.
-- Gain hands-on experience creating identities, organizing groups, and assigning granular permissions in AWS IAM.
+- Understand the core functions and security model of AWS Identity and Access Management (IAM).
+- Build proficiency in provisioning and managing IAM Users, Groups, Roles, and Policies.
+- Enforce the Principle of Least Privilege to minimize unnecessary permissions across cloud workloads.
+- Harden AWS account security through Multi-Factor Authentication (MFA) and proper Access Key management.
+- Gain practical experience creating identities, structuring groups, and assigning granular access controls in AWS IAM.
 
-### Tasks to be completed this week:
+### Tasks to be carried out this week:
 
 | Day | Task | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| 2 | - Study the core concepts of AWS Identity and Access Management (IAM).<br>- Examine how IAM governs authentication and fine-grained authorization across AWS resources.<br>- Distinguish between IAM Users, Groups, Roles, and Policies. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/) |
-| 2 | - Learn procedures for provisioning and administering IAM Users.<br>- Practice creating IAM Users and configuring console login credentials.<br>- Explore grouping strategies using IAM Groups.<br>- Practice assigning users to groups and verifying inherited permissions. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/) |
-| 2 | - Study IAM Policies and their JSON document syntax.<br>- Break down policy elements including `Effect`, `Action`, `Resource`, and `Condition`.<br>- Practice attaching policies to IAM Users and IAM Groups.<br>- Compare AWS managed policies with customer managed policies. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/) |
-| 2 | - Examine IAM Roles and how they differ from standard IAM Users.<br>- Explore delegating temporary cross-service permissions via IAM Roles.<br>- Study the Principle of Least Privilege and its security impact. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/) |
-| 2 | - Study Multi-Factor Authentication (MFA) and its role in hardening AWS accounts.<br>- Evaluate Access Key lifecycle management and the security risks of static, long-term credentials.<br>- Review IAM security best practices and audit configured permissions. | 21/09/2026 | 21/09/2026 | [AWS IAM Workshop](https://000002.awsfcaj.com/)<br>[AWS MFA Documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html) |
+| Monday | - Explore the fundamentals of AWS Identity and Access Management (IAM).<br>- Analyze how IAM handles authentication and granular authorization across AWS services.<br>- Differentiate between IAM Users, Groups, Roles, and Policies. | 21/09/2026 | 21/09/2026 | https://000002.awsfcaj.com/ |
+| Tuesday | - Review workflows for creating and administering IAM Users.<br>- Practice provisioning IAM Users and setting up console access credentials.<br>- Study group-based permission management using IAM Groups.<br>- Practice adding users to groups and validating inherited permissions. | 22/09/2026 | 22/09/2026 | https://000002.awsfcaj.com/ |
+| Wednesday | - Dive into IAM Policies and their JSON document structure.<br>- Break down core policy components including `Effect`, `Action`, `Resource`, and `Condition`.<br>- Practice attaching policies to both IAM Users and IAM Groups.<br>- Contrast AWS managed policies with customer managed policies. | 23/09/2026 | 23/09/2026 | https://000002.awsfcaj.com/ |
+| Thursday | - Study IAM Roles and how they differ from standard IAM Users.<br>- Explore delegating temporary, cross-service permissions via IAM Roles.<br>- Examine the Principle of Least Privilege and its role in reducing security risks. | 24/09/2026 | 24/09/2026 | https://000002.awsfcaj.com/ |
+| Friday | - Explore Multi-Factor Authentication (MFA) and how it strengthens AWS account protection.<br>- Assess Access Key lifecycle management and the risks associated with static, long-term credentials.<br>- Review IAM security best practices and audit existing permissions. | 25/09/2026 | 25/09/2026 | https://000002.awsfcaj.com/<br>[AWS MFA Documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html) |
 
 ### Week 2 Achievements:
 
-During the second week, I focused on **AWS Identity and Access Management (IAM)**—the foundational service responsible for governing identities and controlling access across an AWS environment.
+Throughout the second week, I concentrated on **AWS Identity and Access Management (IAM)**—the core service for governing identities and enforcing access control across AWS environments.
 
-I began by examining how IAM structures authentication and authorization, clarifying the distinct roles of **IAM Users, Groups, Roles, and Policies**. Understanding how these four building blocks interact gave me a clear framework for designing structured access control across cloud workloads.
+I started by exploring how IAM separates authentication from authorization, gaining a clear understanding of **IAM Users, Groups, Roles, and Policies**. Seeing how these four components work together provided a practical blueprint for organizing access control at scale.
 
-Moving into hands-on exercises, I created IAM Users and organized them into IAM Groups. Managing permissions at the group level rather than attaching policies to individual accounts streamlines administration and reduces configuration drift. I then practiced defining allowed and denied operations on specific AWS resources through IAM Policies.
+In the hands-on labs, I provisioned IAM Users and grouped them into IAM Groups. Assigning permissions at the group level rather than to individual accounts simplifies ongoing administration and helps prevent configuration inconsistencies. From there, I practiced defining explicit allow and deny rules for specific AWS resources using IAM Policies.
 
-To write and evaluate permissions accurately, I analyzed the JSON structure of IAM Policies, focusing on the **`Effect`**, **`Action`**, **`Resource`**, and **`Condition`** elements. Comparing **AWS managed policies** against **customer managed policies** also highlighted when to use pre-built templates versus tailored rules for stricter control.
+To author and review permissions effectively, I studied the JSON syntax of IAM Policies, paying close attention to **`Effect`**, **`Action`**, **`Resource`**, and **`Condition`**. Comparing **AWS managed policies** with **customer managed policies** also clarified when to rely on pre-configured templates versus crafting custom policies for tighter security.
 
-Another key focus of the week was **IAM Roles** and the **Principle of Least Privilege**. Rather than granting overly broad permissions that expand the attack surface, access should be scoped strictly to what a workload requires. Using IAM Roles enables AWS services to assume temporary credentials securely without embedding static user keys.
+Another major highlight was working with **IAM Roles** and applying the **Principle of Least Privilege**. Instead of assigning broad permissions that widen the attack surface, access should be restricted strictly to what a task requires. Leveraging IAM Roles allows AWS services to assume temporary credentials securely without hardcoding static user keys.
 
-Finally, I reviewed account-hardening practices centered on **Multi-Factor Authentication (MFA)** and **Access Key** management—reinforcing the importance of protecting root and user sign-ins, avoiding unnecessary long-term keys, and auditing permissions regularly.
+Lastly, I reviewed account-hardening measures focused on **Multi-Factor Authentication (MFA)** and **Access Key** hygiene—reinforcing the need to secure root and user logins, avoid unnecessary long-term keys, and regularly audit access permissions.
 
-By the end of Week 2, I had built a solid command of identity governance and access control on AWS, providing essential security grounding for deploying cloud architectures in subsequent weeks.
+By the close of Week 2, I had developed a solid foundation in AWS identity governance and access management, equipping me with essential security practices for building cloud architectures in the weeks ahead.

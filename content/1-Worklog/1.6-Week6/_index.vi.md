@@ -1,42 +1,34 @@
 ---
-title: "Worklog Tuần 6"
+title: "Tuần 6: Tính sẵn sàng cao và Co giãn tự động với ELB & EC2 Auto Scaling"
 date: 2026-10-19
 weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Mục tiêu tuần 6:
+### Mục tiêu Tuần 6:
 
-- Nắm vững vai trò và cơ chế điều phối lưu lượng của Elastic Load Balancing (ELB).
-- Phân biệt các loại Load Balancer trên AWS, trọng tâm là Application Load Balancer (ALB).
-- Hiểu rõ nguyên lý hoạt động của Target Groups và cơ chế kiểm tra sức khỏe Health Checks.
-- Nắm bắt cơ chế tự động mở rộng và thu hẹp tài nguyên tính toán thông qua EC2 Auto Scaling.
-- Tìm hiểu cách thiết lập Launch Templates và các chính sách Scaling Policies.
-- Thực hành triển khai hệ thống EC2 tích hợp Application Load Balancer và Auto Scaling Group.
+- **Phân phối lưu lượng:** Hiểu cách Elastic Load Balancing (ELB) điều phối tải đến các máy chủ backend và so sánh giữa ALB, NLB, GWLB.
+- **Định tuyến Tầng 7 & Giám sát:** Nắm vững các thành phần của Application Load Balancer (ALB) gồm Listeners, Listener Rules, Target Groups và Health Checks.
+- **Co giãn tài nguyên động:** Hiểu cách EC2 Auto Scaling tự động điều chỉnh năng lực tính toán thông qua Launch Templates và Scaling Policies.
+- **Thực hành kiến trúc:** Triển khai và kiểm thử một hệ thống EC2 có khả năng chịu tải và tự động mở rộng, kết hợp giữa ALB và Auto Scaling Group.
 
-### Các công việc cần triển khai trong tuần này:
+### Kế hoạch công việc trong tuần:
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Trọng tâm & Hoạt động | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu tổng quan về Elastic Load Balancing (ELB) và cơ chế phân tán lưu lượng truy cập qua nhiều máy chủ.<br>- Khảo sát các dòng Load Balancer trên AWS cùng đặc điểm vận hành của từng loại.<br>- So sánh Application Load Balancer (ALB), Network Load Balancer (NLB) và Gateway Load Balancer (GWLB). | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
-| 2 | - Nghiên cứu kiến trúc và luồng điều hướng yêu cầu của Application Load Balancer (ALB).<br>- Tìm hiểu vai trò của Listener, Listener Rules và Target Groups.<br>- Hiểu cách ALB tiếp nhận và định tuyến lưu lượng HTTP/HTTPS tới các EC2 Instances.<br>- Thực hành cấu hình Target Group và đăng ký các EC2 Instances làm Targets. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
-| 2 | - Tìm hiểu cơ chế kiểm tra sức khỏe Health Checks của Target Groups.<br>- Khảo sát các trạng thái hoạt động của từng Target được đăng ký.<br>- Hiểu cách Load Balancer phát hiện và cô lập các máy chủ gặp sự cố để tránh gián đoạn dịch vụ.<br>- Thực hành theo dõi trạng thái Health Check của các EC2 Instances. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
-| 2 | - Tìm hiểu tổng quan về dịch vụ EC2 Auto Scaling.<br>- Phân tích các tham số dung lượng của Auto Scaling Group gồm Minimum Capacity, Desired Capacity và Maximum Capacity.<br>- Nghiên cứu Launch Templates trong việc chuẩn hóa thông số khởi tạo EC2 Instances.<br>- Làm rõ mối liên kết giữa Auto Scaling Group và Load Balancer. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
-| 2 | - Khảo sát các loại Scaling Policies và ngưỡng chỉ số kích hoạt mở rộng hoặc thu hẹp tài nguyên.<br>- Tìm hiểu Target Tracking Scaling cùng các chỉ số giám sát liên quan.<br>- Thực hành kết hợp Auto Scaling Group với Application Load Balancer.<br>- Kiểm thử khả năng tự động co giãn số lượng máy chủ và phân phối lưu lượng khi tải thay đổi. | 19/10/2026 | 19/10/2026 | [AWS Auto Scaling & Load Balancing Workshop](https://000006.awsfcaj.com/) |
+| Thứ 2 | **Nền tảng ELB & Các loại Load Balancer:**<br>- Tìm hiểu cách Elastic Load Balancing phân bổ lưu lượng truy cập đến nhiều máy chủ backend.<br>- Khảo sát các loại Load Balancer trên AWS cùng từng trường hợp sử dụng cụ thể.<br>- So sánh Application Load Balancer (ALB), Network Load Balancer (NLB) và Gateway Load Balancer (GWLB). | 19/10/2026 | 19/10/2026 | https://000006.awsfcaj.com/ |
+| Thứ 3 | **Application Load Balancer (ALB):**<br>- Nghiên cứu kiến trúc ALB và quy trình định tuyến lưu lượng HTTP/HTTPS ở Tầng 7.<br>- Tìm hiểu Listeners, Listener Rules và Target Groups.<br>- Thực hành tạo Target Group và đăng ký các EC2 Instances làm target. | 20/10/2026 | 20/10/2026 | https://000006.awsfcaj.com/ |
+| Thứ 4 | **Health Checks & Cơ chế dự phòng:**<br>- Tìm hiểu cách Target Group Health Checks kiểm tra định kỳ trạng thái sẵn sàng của backend.<br>- Xem xét các trạng thái sức khỏe (health states) và cơ chế tự động cô lập instance gặp sự cố.<br>- Thực hành kiểm tra trạng thái Health Check của các EC2 Instances đã đăng ký. | 21/10/2026 | 21/10/2026 | https://000006.awsfcaj.com/ |
+| Thứ 5 | **EC2 Auto Scaling & Launch Templates:**<br>- Hiểu rõ các ngưỡng dung lượng của Auto Scaling Group (Minimum, Desired và Maximum Capacity).<br>- Khám phá Launch Templates để chuẩn hóa cấu hình khi khởi tạo EC2 instance.<br>- Hệ thống hóa cách Auto Scaling Group tích hợp với Elastic Load Balancer. | 22/10/2026 | 22/10/2026 | https://000006.awsfcaj.com/ |
+| Thứ 6 | **Scaling Policies & Lab Tích hợp:**<br>- Nghiên cứu các chính sách co giãn dựa trên chỉ số, bao gồm Target Tracking Scaling và cảnh báo CloudWatch.<br>- Tích hợp Auto Scaling Group với Application Load Balancer.<br>- Kiểm thử khả năng tự động mở rộng (scale-out), thu hẹp (scale-in) và phân phối lưu lượng khi tải thay đổi. | 23/10/2026 | 23/10/2026 | https://000006.awsfcaj.com/ |
 
-### Kết quả đạt được tuần 6:
+### Kết quả & Bài học trọng tâm:
 
-Trong tuần thực tập thứ sáu, mình tập trung nghiên cứu **Elastic Load Balancing (ELB)** và **EC2 Auto Scaling** — hai dịch vụ nền tảng giúp phân phối lưu lượng đồng đều và tự động điều chỉnh năng lực tính toán theo nhu cầu thực tế trên AWS.
+- **Lựa chọn Load Balancer phù hợp:** Hiểu rõ sự khác biệt giữa ALB, NLB và GWLB ở các tầng khác nhau của mô hình OSI, giúp chọn đúng dịch vụ cân bằng tải cho từng giao thức và yêu cầu hiệu năng.
+- **Làm chủ định tuyến Tầng 7:** Nắm vững cách ALB đánh giá lưu lượng HTTP/HTTPS qua Listeners và Listener Rules để chuyển tiếp chính xác đến các EC2 target trong Target Group.
+- **Tăng cường khả năng chịu lỗi tự động:** Thấy rõ cách Target Group Health Checks giám sát liên tục và tự động ngừng điều hướng lưu lượng tới các instance lỗi, hạn chế tối đa gián đoạn dịch vụ.
+- **Chuẩn hóa co giãn hạ tầng:** Biết cách dùng Launch Templates để đảm bảo cấu hình đồng nhất cho các máy chủ mới sinh ra, kết hợp cùng các ngưỡng Minimum, Desired và Maximum Capacity của Auto Scaling Group.
+- **Kiến trúc co giãn toàn trình:** Tích hợp thành công Auto Scaling Group với ALB bằng Target Tracking Scaling, xác nhận các instance mới tự động đăng ký vào Target Group khi tải tăng đột biến và tự hủy gọn gàng khi nhu cầu giảm xuống.
 
-Trước tiên, mình tìm hiểu cách Elastic Load Balancing chia tải lưu lượng truy cập đến nhiều máy chủ backend nhằm loại bỏ điểm lỗi đơn lẻ. Việc đối chiếu giữa **Application Load Balancer (ALB)**, **Network Load Balancer (NLB)** và **Gateway Load Balancer (GWLB)** giúp mình phân biệt rõ tầng mạng hoạt động cũng như bài toán ứng dụng phù hợp cho từng loại.
-
-Đi sâu vào **Application Load Balancer (ALB)**, mình nghiên cứu cơ chế xử lý lưu lượng HTTP/HTTPS ở tầng ứng dụng thông qua **Listener, Listener Rules và Target Groups**. Quá trình thực hành tạo Target Group và đăng ký các EC2 Instances giúp mình nắm vững cách ALB đánh giá quy tắc và chuyển tiếp yêu cầu tới đúng nhóm máy chủ đích.
-
-Khía cạnh đảm bảo độ tin cậy dẫn tới nội dung về **Health Checks**. Hiểu rõ cách Target Group gửi các kiểm tra định kỳ để theo dõi tình trạng từng Target — và cách Load Balancer tự động ngắt lưu lượng tới các máy chủ không phản hồi cho đến khi phục hồi — cho thấy rõ vai trò của ELB trong việc nâng cao khả năng chịu lỗi của hệ thống.
-
-Song song với cân bằng tải, mình tìm hiểu **EC2 Auto Scaling** cùng ba mốc quản lý dung lượng: **Minimum Capacity, Desired Capacity và Maximum Capacity**. Bên cạnh đó, việc nghiên cứu **Launch Templates** giúp mình hiểu cách đóng gói sẵn cấu hình mẫu (AMI, Instance Type, Key Pair, Security Group) để Auto Scaling Group có thể tự động khởi tạo thêm máy chủ đồng nhất mỗi khi cần mở rộng.
-
-Cuối cùng, mình tìm hiểu **Scaling Policies**, trọng tâm là **Target Tracking Scaling**, để nắm cơ chế tự động tăng hoặc giảm số lượng máy chủ dựa trên chỉ số giám sát. Qua bài thực hành kết hợp Auto Scaling Group với Application Load Balancer, mình quan sát được cách các máy chủ mới tạo tự động gia nhập Target Group để gánh tải khi lưu lượng tăng và tự thu hồi khi tải giảm.
-
-Khép lại tuần thứ sáu, mình đã nắm vững phương pháp xây dựng kiến trúc có khả năng cân bằng tải và tự động mở rộng linh hoạt trên AWS — tạo cơ sở quan trọng để triển khai các hệ thống đạt tính sẵn sàng cao trong những tuần tiếp theo.
+Nhìn chung, Tuần 6 đã giúp tôi xây dựng nền tảng vững chắc trong việc thiết kế các hệ thống cân bằng tải và tự động co giãn trên AWS — yếu tố cốt lõi để duy trì tính sẵn sàng cao cho ứng dụng đám mây.

@@ -1,42 +1,34 @@
 ---
-title: "Worklog Tuần 7"
+title: "Tuần 7: Tự động hóa Hạ tầng Đám mây với AWS CloudFormation"
 date: 2026-10-26
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Mục tiêu tuần 7:
+### Mục tiêu Tuần 7:
 
-- Nắm vững khái niệm cốt lõi và vai trò của Infrastructure as Code (IaC) trong vận hành đám mây.
-- Hiểu rõ chức năng của AWS CloudFormation trong việc tự động hóa khởi tạo và quản lý hạ tầng.
-- Phân tích cấu trúc tổng thể cùng các thành phần chính của một CloudFormation Template.
-- Thành thạo cú pháp YAML và JSON khi mô tả tài nguyên AWS.
-- Nắm bắt quy trình khởi tạo, xem trước thay đổi, cập nhật và xóa bỏ CloudFormation Stacks.
-- Thực hành triển khai và xử lý lỗi tài nguyên AWS thông qua CloudFormation.
+- **Nguyên lý Infrastructure as Code (IaC):** Nắm vững lợi ích vận hành của việc mô hình hóa hạ tầng bằng mã khai báo so với thao tác thủ công trên console.
+- **Cấu trúc Template:** Thành thạo bố cục của một AWS CloudFormation template — bao gồm `Parameters`, `Resources`, `Outputs` và `Mappings` — dưới cả hai định dạng YAML và JSON.
+- **Quản lý phụ thuộc tài nguyên:** Sử dụng các hàm nội tại (`Ref`, `Fn::GetAtt`) để truyền thuộc tính động và điều phối thứ tự khởi tạo giữa các tài nguyên liên kết.
+- **Vòng đời & Triển khai Stack:** Thực hành triển khai, xem trước thay đổi qua Change Sets, xử lý lỗi rollback và dọn dẹp CloudFormation Stacks an toàn.
 
-### Các công việc cần triển khai trong tuần này:
+### Kế hoạch công việc trong tuần:
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Trọng tâm & Hoạt động | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Tìm hiểu tư duy nền tảng của Infrastructure as Code (IaC).<br>- Phân tích lợi ích khi quản trị hạ tầng bằng mã nguồn thay cho thao tác cấu hình thủ công.<br>- Nghiên cứu vai trò của AWS CloudFormation trong tự động hóa cấp phát tài nguyên AWS.<br>- So sánh quy trình triển khai thủ công trên Console với phương pháp áp dụng IaC. | 26/10/2026 | 26/10/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/) |
-| 2 | - Khảo sát cấu trúc chuẩn của một CloudFormation Template.<br>- Nghiên cứu chức năng của các khối `Parameters`, `Resources`, `Outputs` và `Mappings`.<br>- Làm quen với cách viết và định dạng cú pháp YAML, JSON trong Template.<br>- Phân tích cách khai báo loại tài nguyên và thuộc tính đi kèm trong phần `Resources`. | 26/10/2026 | 26/10/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/) |
-| 2 | - Thực hành khai báo nhiều tài nguyên AWS có liên kết với nhau trong CloudFormation Template.<br>- Sử dụng các hàm nội tại như `Ref` và `Fn::GetAtt` để tham chiếu giá trị và thuộc tính giữa các tài nguyên.<br>- Thiết lập `Parameters` giúp tái sử dụng Template với nhiều bộ tham số đầu vào.<br>- Khai báo `Outputs` nhằm xuất ra các thông tin cần thiết sau khi triển khai Stack. | 26/10/2026 | 26/10/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/) |
-| 2 | - Tìm hiểu vòng đời khởi tạo và quản trị CloudFormation Stacks.<br>- Theo dõi và giải mã các trạng thái chuyển đổi của Stack khi tạo mới, cập nhật hoặc rollback.<br>- Nghiên cứu quy trình cập nhật hạ tầng hiện có thông qua phiên bản Template mới.<br>- Sử dụng `Change Sets` để xem trước toàn bộ thay đổi và đánh giá tác động trước khi thực thi. | 26/10/2026 | 26/10/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/) |
-| 2 | - Thực hành biên soạn CloudFormation Template hoàn chỉnh bằng cú pháp YAML.<br>- Triển khai tự động các tài nguyên AWS mục tiêu thông qua CloudFormation.<br>- Thực hành khởi tạo Stack, giám sát tiến trình triển khai và cập nhật cấu hình.<br>- Kiểm tra tài nguyên sau khởi tạo và tìm hiểu cách khoanh vùng, khắc phục lỗi triển khai.<br>- Thực hiện xóa Stack để thu hồi tài nguyên gọn gàng sau khi hoàn tất bài lab. | 26/10/2026 | 26/10/2026 | [AWS CloudFormation Workshop](https://000037.awsfcaj.com/) |
+| Thứ 2 | **Nền tảng IaC & AWS CloudFormation:**<br>- Tìm hiểu tư duy cốt lõi của Infrastructure as Code (IaC).<br>- So sánh phương pháp cấp phát hạ tầng bằng mã khai báo với cấu hình thủ công trên console.<br>- Khám phá cách AWS CloudFormation tự động hóa vòng đời tài nguyên. | 26/10/2026 | 26/10/2026 | https://000037.awsfcaj.com/ |
+| Thứ 3 | **Cấu trúc & Cú pháp Template:**<br>- Phân tích bố cục chuẩn của một CloudFormation template (`Parameters`, `Resources`, `Outputs`, `Mappings`).<br>- Thực hành đọc và viết cú pháp template chuẩn xác bằng YAML và JSON.<br>- Nghiên cứu cách khai báo loại tài nguyên AWS và các thuộc tính bên trong khối `Resources`. | 27/10/2026 | 27/10/2026 | https://000037.awsfcaj.com/ |
+| Thứ 4 | **Liên kết Phụ thuộc & Hàm nội tại:**<br>- Khai báo các tài nguyên AWS có mối liên hệ phụ thuộc lẫn nhau trong cùng một template.<br>- Áp dụng các hàm nội tại như `Ref` và `Fn::GetAtt` để truyền ID và thuộc tính động giữa các tài nguyên.<br>- Cấu hình `Parameters` để tái sử dụng template và định nghĩa `Outputs` để xuất các thông số quan trọng. | 28/10/2026 | 28/10/2026 | https://000037.awsfcaj.com/ |
+| Thứ 5 | **Vận hành Stack & Change Sets:**<br>- Tìm hiểu toàn bộ vòng đời của CloudFormation Stack và ý nghĩa các trạng thái chuyển đổi.<br>- Thực hành cập nhật hạ tầng hiện có một cách an toàn thông qua bản sửa đổi template.<br>- Tạo và rà soát `Change Sets` để xem trước các thay đổi và đánh giá tác động trước khi thực thi. | 29/10/2026 | 29/10/2026 | https://000037.awsfcaj.com/ |
+| Thứ 6 | **Lab Triển khai YAML Toàn trình:**<br>- Viết một CloudFormation template hoàn chỉnh bằng YAML để tự động khởi tạo các tài nguyên AWS mục tiêu.<br>- Khởi chạy Stack, theo dõi sự kiện triển khai và áp dụng các cập nhật cấu hình.<br>- Kiểm tra tài nguyên đã tạo, chẩn đoán lỗi rollback và xóa Stack gọn gàng sau khi hoàn tất bài lab. | 30/10/2026 | 30/10/2026 | https://000037.awsfcaj.com/ |
 
-### Kết quả đạt được tuần 7:
+### Kết quả & Bài học trọng tâm:
 
-Trong tuần thực tập thứ bảy, mình tập trung nghiên cứu **Infrastructure as Code (IaC)** và **AWS CloudFormation** — dịch vụ cho phép mô hình hóa, cấp phát và quản lý toàn bộ tài nguyên AWS tự động thông qua các tệp Template khai báo.
+- **Mô hình hóa hạ tầng nhất quán:** Hiểu rõ cách định nghĩa môi trường đám mây bằng mã nguồn giúp loại bỏ sai lệch cấu hình thủ công, dễ dàng quản lý phiên bản và tái lập toàn bộ hạ tầng một cách đồng nhất.
+- **Thành thạo thiết kế Template:** Nắm vững vai trò của `Parameters`, `Resources`, `Outputs` và `Mappings` trên cả YAML lẫn JSON, giúp xây dựng các template linh hoạt và có tính tái sử dụng cao.
+- **Liên kết tài nguyên động:** Làm chủ các hàm nội tại (`Ref` và `Fn::GetAtt`) để truyền giá trị thời gian chạy giữa các thành phần, giúp CloudFormation tự động xác định đúng thứ tự khởi tạo.
+- **Quản trị Stack an toàn:** Biết cách theo dõi trạng thái chuyển đổi của Stack và tận dụng Change Sets để xem trước các thao tác thêm, sửa hoặc xóa trước khi áp dụng lên hệ thống đang vận hành.
+- **Thực hành triển khai & dọn dẹp:** Tự viết và triển khai thành công các template YAML, xử lý sự cố rollback và thực hiện xóa Stack đúng quy trình để tránh phát sinh chi phí dư thừa.
 
-Trước hết, mình tìm hiểu triết lý cốt lõi của Infrastructure as Code cùng những giá trị thực tiễn mà phương pháp này mang lại. Thay vì phải thao tác thủ công từng bước trên giao diện quản lý dễ phát sinh sai sót, việc định nghĩa hạ tầng bằng mã nguồn đảm bảo tính nhất quán cao giữa các môi trường, dễ dàng kiểm soát phiên bản và cho phép tái sử dụng cấu hình nhanh chóng.
-
-Tiếp nối phần nền tảng, mình đi sâu phân tích cấu trúc của **CloudFormation Template** với bốn thành phần trọng tâm gồm **`Parameters`**, **`Resources`**, **`Outputs`** và **`Mappings`**. Việc nắm rõ cách `Resources` định nghĩa hạ tầng đích, `Parameters` truyền linh hoạt dữ liệu đầu vào lúc chạy và `Outputs` hiển thị thông tin kết quả sau triển khai — song song với việc sử dụng thành thạo cú pháp **YAML** và **JSON** — giúp mình tự tin hơn khi thiết kế các mẫu triển khai chuẩn hóa.
-
-Xử lý sự phụ thuộc giữa các thành phần hạ tầng là một nội dung quan trọng khác trong tuần. Thông qua việc vận dụng các hàm nội tại như **`Ref`** và **`Fn::GetAtt`**, mình hiểu cách truy xuất mã định danh và thuộc tính động giữa các tài nguyên khai báo trong cùng Template, giúp CloudFormation tự động xác định thứ tự khởi tạo chính xác.
-
-Bên cạnh khâu viết Template, mình nghiên cứu quy trình vận hành thực tế thông qua **CloudFormation Stacks**. Việc theo dõi các trạng thái hoạt động của Stack, cập nhật cấu hình bằng Template mới và sử dụng **Change Sets** để kiểm tra trước mọi thay đổi thêm, sửa hoặc xóa trước khi áp dụng cho thấy rõ vai trò của IaC trong việc giảm thiểu rủi ro gián đoạn hệ thống đang chạy.
-
-Cuối cùng, mình trực tiếp thực hành viết CloudFormation Template bằng YAML để triển khai tài nguyên AWS, giám sát sự kiện khởi tạo Stack, phân tích nguyên nhân khi gặp lỗi cấu hình và xóa Stack để dọn dẹp tài nguyên sau khi hoàn thành bài thực hành.
-
-Khép lại tuần thứ bảy, mình đã nắm vững phương pháp quản trị hạ tầng bằng mã nguồn với AWS CloudFormation — tạo nền tảng quan trọng giúp nâng cao tính đồng bộ, khả năng tái sử dụng và hiệu quả vận hành cho các kiến trúc đám mây ở những tuần tiếp theo.
+Nhìn chung, Tuần 7 đã xây dựng nền tảng vững chắc về quản trị hạ tầng bằng mã khai báo với AWS CloudFormation — trang bị quy trình triển khai tự động và ổn định cho các kiến trúc đám mây phức tạp ở những học phần tiếp theo.
