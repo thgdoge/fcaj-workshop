@@ -1,10 +1,10 @@
-﻿+++
-title = "Week 8: Building Automated CI/CD Pipelines on AWS"
-date = 2026-11-02
-weight = 8
-chapter = false
-pre = "<b> 1.8. </b>"
-+++
+﻿---
+title: "Week 8: Building Automated CI/CD Pipelines on AWS"
+date: 2026-11-02
+weight: 8
+chapter: false
+pre: "<b> 1.8. </b>"
+---
 
 ## 1. Work Objectives
 

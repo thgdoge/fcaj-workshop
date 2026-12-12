@@ -1,10 +1,10 @@
-﻿+++
-title = "Tuần 8: Xây dựng Quy trình CI/CD Tự động trên AWS"
-date = 2026-11-02
-weight = 8
-chapter = false
-pre = "<b> 1.8. </b>"
-+++
+﻿---
+title: "Tuần 8: Xây dựng Quy trình CI/CD Tự động trên AWS"
+date: 2026-11-02
+weight: 8
+chapter: false
+pre: "<b> 1.8. </b>"
+---
 
 ## 1. Mục tiêu công việc
 
