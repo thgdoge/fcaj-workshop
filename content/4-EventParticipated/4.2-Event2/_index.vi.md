@@ -1,5 +1,5 @@
 ﻿---
-title = "Sự kiện 1: AWS Cloud & AI Day Hanoi - Watch Party: Ho Chi Minh City"
+title: "Sự kiện 1: AWS Cloud & AI Day Hanoi - Watch Party: Ho Chi Minh City"
 date: 2026-09-29
 weight: 1
 chapter: false
