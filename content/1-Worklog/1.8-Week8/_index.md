@@ -1,4 +1,4 @@
-+++
+﻿+++
 title = "Week 8: Building Automated CI/CD Pipelines on AWS"
 date = 2026-11-02
 weight = 8

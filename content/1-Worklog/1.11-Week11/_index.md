@@ -1,4 +1,4 @@
-+++
+﻿+++
 title = "Week 11: Containerizing and Orchestrating Workloads with Docker and Amazon ECS"
 date = 2026-11-23
 weight = 11

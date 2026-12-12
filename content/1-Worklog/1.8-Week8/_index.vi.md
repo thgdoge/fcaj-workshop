@@ -1,4 +1,4 @@
-+++
+﻿+++
 title = "Tuần 8: Xây dựng Quy trình CI/CD Tự động trên AWS"
 date = 2026-11-02
 weight = 8
