@@ -1,4 +1,4 @@
----
+﻿---
 title: "Week 6: High Availability and Elasticity with ELB and EC2 Auto Scaling"
 date: 2026-10-19
 weight: 6

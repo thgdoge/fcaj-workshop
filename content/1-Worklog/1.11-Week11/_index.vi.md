@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.11. </b>"
 +++
 
-# Tuần 11: Đóng gói và Điều phối Ứng dụng Container với Docker và Amazon ECS
-
 ## 1. Mục tiêu công việc
 
 - **Nguyên lý Containerization:** Nắm vững cách đóng gói ứng dụng kèm các thư viện phụ thuộc để đảm bảo tính di động và thực thi đồng nhất trên mọi môi trường.

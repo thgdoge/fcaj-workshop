@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.8. </b>"
 +++
 
-# Week 8: Building Automated CI/CD Pipelines on AWS
-
 ## 1. Work Objectives
 
 - **CI/CD Core Concepts:** Grasp the principles of Continuous Integration, Continuous Delivery, and Continuous Deployment, and how they streamline software release cycles.

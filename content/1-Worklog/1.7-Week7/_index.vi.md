@@ -1,4 +1,4 @@
----
+﻿---
 title: "Tuần 7: Tự động hóa Hạ tầng Đám mây với AWS CloudFormation"
 date: 2026-10-26
 weight: 7

@@ -1,12 +1,10 @@
----
+﻿---
 title: "Nhật ký công việc"
 date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
-
-# Tổng quan Nhật ký Công việc Hàng tuần
 
 Phần này ghi lại lộ trình 12 tuần học tập và thực hành triển khai trên AWS từ ngày **14/09/2026 đến ngày 06/12/2026**. Mỗi báo cáo tuần trình bày chi tiết mục tiêu trọng tâm, các công việc đã thực hiện, kết quả kỹ thuật đạt được cùng nguồn tài liệu tham khảo đi kèm.
 

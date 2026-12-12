@@ -1,4 +1,4 @@
----
+﻿---
 title: "Week 7: Automating Cloud Infrastructure with AWS CloudFormation"
 date: 2026-10-26
 weight: 7

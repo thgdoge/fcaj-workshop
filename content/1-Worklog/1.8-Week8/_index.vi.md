@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.8. </b>"
 +++
 
-# Tuần 8: Xây dựng Quy trình CI/CD Tự động trên AWS
-
 ## 1. Mục tiêu công việc
 
 - **Khái niệm cốt lõi CI/CD:** Nắm vững nguyên lý của Continuous Integration, Continuous Delivery và Continuous Deployment, cùng cách chúng tối ưu hóa chu kỳ phát hành phần mềm.

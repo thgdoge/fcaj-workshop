@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.10. </b>"
 +++
 
-# Week 10: Building Event-Driven Serverless Applications on AWS
-
 ## 1. Work Objectives
 
 - **Serverless Foundations:** Grasp the core principles of Serverless Computing and how event-driven execution eliminates manual server administration.

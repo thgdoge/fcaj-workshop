@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.9. </b>"
 +++
 
-# Tuần 9: Giám sát và Ghi nhật ký Hệ thống với CloudWatch và CloudTrail
-
 ## 1. Mục tiêu công việc
 
 - **Nền tảng khả năng quan sát (Observability):** Hiểu tầm quan trọng của việc giám sát liên tục và thu thập log tập trung trong vận hành hệ thống AWS ổn định.

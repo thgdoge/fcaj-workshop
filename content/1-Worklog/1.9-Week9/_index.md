@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.9. </b>"
 +++
 
-# Week 9: Cloud Observability and Auditing with CloudWatch and CloudTrail
-
 ## 1. Work Objectives
 
 - **Observability Foundations:** Understand why continuous monitoring and centralized logging are essential for reliable AWS operations.

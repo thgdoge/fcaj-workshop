@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.11. </b>"
 +++
 
-# Week 11: Containerizing and Orchestrating Workloads with Docker and Amazon ECS
-
 ## 1. Work Objectives
 
 - **Containerization Principles:** Grasp how packaging applications with their dependencies ensures portable, consistent execution across environments.

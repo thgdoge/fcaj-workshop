@@ -1,4 +1,4 @@
----
+﻿---
 title: "Worklog"
 date: 2026-09-14
 weight: 1
@@ -6,7 +6,6 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-# Weekly Worklog Overview
 
 This section documents my structured 12-week AWS learning and hands-on implementation journey from **September 14, 2026, to December 6, 2026**. Each weekly log details the core objectives, executed tasks, key technical takeaways, and supporting reference materials.
 

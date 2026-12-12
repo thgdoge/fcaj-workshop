@@ -6,8 +6,6 @@ chapter = false
 pre = "<b> 1.10. </b>"
 +++
 
-# Tuần 10: Xây dựng Ứng dụng Serverless Hướng sự kiện trên AWS
-
 ## 1. Mục tiêu công việc
 
 - **Nền tảng Serverless:** Nắm vững các nguyên lý cốt lõi của Điện toán Phi máy chủ (Serverless Computing) và cách mô hình thực thi hướng sự kiện loại bỏ nhu cầu quản trị máy chủ thủ công.
