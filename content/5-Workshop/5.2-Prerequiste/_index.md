@@ -26,6 +26,7 @@ Before deploying the AWS infrastructure, prepare the following development tools
 The `AWS-Phishing-Detection/` repository is structured into three main layers: the client-side web interface (`frontend/`), the serverless Python processing engine (`backend/`), and root-level documentation and backups.
 
 ![Source Code Organization of AWS Phishing Detection Engine](/images/repo-structure.png)
+**Figure 5.3. Source Code Organization of AWS Phishing Detection Engine**
 
 - **Frontend (`frontend/`)** — Static web interface built with HTML, CSS, and JavaScript:
   - `index.html`: Single-page interface for submitting URLs, emails, and files for scanning.
