@@ -1,9 +1,9 @@
 ﻿---
-title = "Tuần 7: Tự động hóa Hạ tầng Đám mây với AWS CloudFormation"
+title: "Tuần 7: Tự động hóa Hạ tầng Đám mây với AWS CloudFormation"
 date: 2026-10-26
 weight: 7
 chapter: false
-pre: " <b> 1.7. </b> "
+pre: "<b> 1.7. </b>"
 ---
 
 ### Mục tiêu Tuần 7:

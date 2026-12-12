@@ -1,9 +1,9 @@
 ﻿---
-title = "Week 6: High Availability and Elasticity with ELB and EC2 Auto Scaling"
+title: "Week 6: High Availability and Elasticity with ELB and EC2 Auto Scaling"
 date: 2026-10-19
 weight: 6
 chapter: false
-pre: " <b> 1.6. </b> "
+pre: "<b> 1.6. </b>"
 ---
 
 ### Week 6 Objectives:

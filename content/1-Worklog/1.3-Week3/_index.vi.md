@@ -1,9 +1,9 @@
 ﻿---
-title = "Tuần 3: Xây dựng Hạ tầng Mạng Đám mây với Amazon VPC"
+title: "Tuần 3: Xây dựng Hạ tầng Mạng Đám mây với Amazon VPC"
 date: 2026-09-28
 weight: 3
 chapter: false
-pre: " <b> 1.3. </b> "
+pre: "<b> 1.3. </b>"
 ---
 
 ### Mục tiêu Tuần 3:

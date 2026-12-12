@@ -1,9 +1,9 @@
 ﻿---
-title = "Tuần 6: Tính sẵn sàng cao và Co giãn tự động với ELB & EC2 Auto Scaling"
+title: "Tuần 6: Tính sẵn sàng cao và Co giãn tự động với ELB & EC2 Auto Scaling"
 date: 2026-10-19
 weight: 6
 chapter: false
-pre: " <b> 1.6. </b> "
+pre: "<b> 1.6. </b>"
 ---
 
 ### Mục tiêu Tuần 6:

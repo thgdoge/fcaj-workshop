@@ -1,9 +1,9 @@
 ﻿---
-title = "Week 5: Managed Relational Databases with Amazon RDS"
+title: "Week 5: Managed Relational Databases with Amazon RDS"
 date: 2026-10-12
 weight: 5
 chapter: false
-pre: " <b> 1.5. </b> "
+pre: "<b> 1.5. </b>"
 ---
 
 ### Week 5 Objectives:

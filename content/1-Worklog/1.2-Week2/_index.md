@@ -1,9 +1,9 @@
 ﻿---
-title = "Week 2: Identity and Access Management with AWS IAM"
+title: "Week 2: Identity and Access Management with AWS IAM"
 date: 2026-09-21
 weight: 2
 chapter: false
-pre: " <b> 1.2. </b> "
+pre: "<b> 1.2. </b>"
 ---
 
 ### Week 2 Objectives:
