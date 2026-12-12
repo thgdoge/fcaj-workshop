@@ -1,10 +1,10 @@
-﻿+++
-title = "Tuần 9: Giám sát và Ghi nhật ký Hệ thống với CloudWatch và CloudTrail"
-date = 2026-11-09
-weight = 9
-chapter = false
-pre = "<b> 1.9. </b>"
-+++
+﻿---
+title: "Tuần 9: Giám sát và Ghi nhật ký Hệ thống với CloudWatch và CloudTrail"
+date: 2026-11-09
+weight: 9
+chapter: false
+pre: "<b> 1.9. </b>"
+---
 
 ## 1. Mục tiêu công việc
 

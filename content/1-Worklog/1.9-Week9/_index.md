@@ -1,10 +1,10 @@
-﻿+++
-title = "Week 9: Cloud Observability and Auditing with CloudWatch and CloudTrail"
-date = 2026-11-09
-weight = 9
-chapter = false
-pre = "<b> 1.9. </b>"
-+++
+﻿---
+title: "Week 9: Cloud Observability and Auditing with CloudWatch and CloudTrail"
+date: 2026-11-09
+weight: 9
+chapter: false
+pre: "<b> 1.9. </b>"
+---
 
 ## 1. Work Objectives
 
