@@ -1,9 +1,9 @@
----
+﻿---
 title: "Event 2"
 date: 2026-09-29
-weight: 2
+weight: 1
 chapter: false
-pre: " <b> 4.2. </b> "
+pre: " <b> 4.1. </b> "
 ---
 
 # Summary Report: AWS Cloud & AI Day Hanoi – Watch Party: Ho Chi Minh City (*GenAI-Powered App-DB Modernization* Session)
