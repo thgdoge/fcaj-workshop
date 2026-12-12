@@ -1,10 +1,10 @@
-﻿+++
-title = "Tuần 11: Đóng gói và Điều phối Ứng dụng Container với Docker và Amazon ECS"
-date = 2026-11-23
-weight = 11
-chapter = false
-pre = "<b> 1.11. </b>"
-+++
+﻿---
+title: "Tuần 11: Đóng gói và Điều phối Ứng dụng Container với Docker và Amazon ECS"
+date: 2026-11-23
+weight: 11
+chapter: false
+pre: "<b> 1.11. </b>"
+---
 
 ## 1. Mục tiêu công việc
 

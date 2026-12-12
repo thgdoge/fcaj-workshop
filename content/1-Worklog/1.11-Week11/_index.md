@@ -1,10 +1,10 @@
-﻿+++
-title = "Week 11: Containerizing and Orchestrating Workloads with Docker and Amazon ECS"
-date = 2026-11-23
-weight = 11
-chapter = false
-pre = "<b> 1.11. </b>"
-+++
+﻿---
+title: "Week 11: Containerizing and Orchestrating Workloads with Docker and Amazon ECS"
+date: 2026-11-23
+weight: 11
+chapter: false
+pre: "<b> 1.11. </b>"
+---
 
 ## 1. Work Objectives
 

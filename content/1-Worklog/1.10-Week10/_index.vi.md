@@ -1,10 +1,10 @@
-﻿+++
-title = "Tuần 10: Xây dựng Ứng dụng Serverless Hướng sự kiện trên AWS"
-date = 2026-11-16
-weight = 10
-chapter = false
-pre = "<b> 1.10. </b>"
-+++
+﻿---
+title: "Tuần 10: Xây dựng Ứng dụng Serverless Hướng sự kiện trên AWS"
+date: 2026-11-16
+weight: 10
+chapter: false
+pre: "<b> 1.10. </b>"
+---
 
 ## 1. Mục tiêu công việc
 

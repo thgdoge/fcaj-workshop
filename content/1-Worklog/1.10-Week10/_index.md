@@ -1,10 +1,10 @@
-﻿+++
-title = "Week 10: Building Event-Driven Serverless Applications on AWS"
-date = 2026-11-16
-weight = 10
-chapter = false
-pre = "<b> 1.10. </b>"
-+++
+﻿---
+title: "Week 10: Building Event-Driven Serverless Applications on AWS"
+date: 2026-11-16
+weight: 10
+chapter: false
+pre: "<b> 1.10. </b>"
+---
 
 ## 1. Work Objectives
 
