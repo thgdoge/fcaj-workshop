@@ -1,5 +1,5 @@
 ﻿---
-title: "Tuần 2: Tìm hiểu chuyên sâu về AWS IAM và Kiểm soát Truy cập"
+title = "Tuần 2: Quản lý Danh tính và Quyền truy cập với AWS IAM"
 date: 2026-09-21
 weight: 2
 chapter: false

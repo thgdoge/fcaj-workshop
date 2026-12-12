@@ -1,5 +1,5 @@
 ﻿---
-title: "Tuần 5: Quản trị Cơ sở Dữ liệu Quan hệ với Amazon RDS"
+title = "Tuần 5: Quản trị Cơ sở Dữ liệu Quan hệ với Amazon RDS"
 date: 2026-10-12
 weight: 5
 chapter: false

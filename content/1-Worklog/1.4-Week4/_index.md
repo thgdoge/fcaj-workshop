@@ -1,5 +1,5 @@
 ﻿---
-title: "Week 4: Object Storage, Security, and Lifecycle Automation with Amazon S3"
+title = "Week 4: Object Storage, Security, and Lifecycle Automation with Amazon S3"
 date: 2026-10-05
 weight: 4
 chapter: false

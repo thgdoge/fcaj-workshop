@@ -1,5 +1,5 @@
 ﻿---
-title: "Week 3: Building Cloud Networks with Amazon VPC"
+title = "Week 3: Building Cloud Networks with Amazon VPC"
 date: 2026-09-28
 weight: 3
 chapter: false
