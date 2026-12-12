@@ -17,3 +17,7 @@ pre: " <b> 4.2. </b> "
 
 - Giao lưu, kết nối cùng các thành viên cộng đồng AWS, mentor và các thực tập sinh khác để chia sẻ kinh nghiệm triển khai kiến trúc đám mây.
 - Tổng kết các bài học thực tiễn trong quá trình thực tập và thảo luận các phương pháp tối ưu khi xây dựng ứng dụng trên nền tảng AWS.
+
+### Một số hình ảnh khi tham gia sự kiện
+
+![](/images/meetup.JPEG)

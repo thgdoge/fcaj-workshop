@@ -17,3 +17,6 @@ pre: " <b> 4.2. </b> "
 
 - Connected with AWS community members, mentors, and fellow interns to exchange insights on cloud architecture and deployment experiences.
 - Reviewed practical lessons learned across the internship program and discussed best practices for building scalable cloud applications.
+
+### Some Event Photos
+![](/images/meetup.JPEG)
