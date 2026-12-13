@@ -22,7 +22,7 @@ Throughout my internship, I participated in **two industry and community events*
 
 ### [Event 2](4.3-Event3/)
 
-&emsp;**Event Name:** Mini Meetup
+&emsp;**Event Name:** Cloud Mastery x FCAJ - Practical CloudOps Workshop
 
 &emsp;**Date & Time:** 09:00, Saturday, December 12, 2026
 
