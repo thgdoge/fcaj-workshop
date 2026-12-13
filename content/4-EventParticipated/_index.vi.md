@@ -22,7 +22,7 @@ Trong suốt quá trình thực tập, tôi đã tham gia **hai sự kiện côn
 
 ### [Sự kiện 2](4.3-Event3/)
 
-&emsp;**Tên sự kiện:** Mini Meetup
+&emsp;**Tên sự kiện:** Cloud Mastery x FCAJ - Practical CloudOps Workshop
 
 &emsp;**Thời gian:** 09:00, Thứ Bảy, ngày 12/12/2026
 
